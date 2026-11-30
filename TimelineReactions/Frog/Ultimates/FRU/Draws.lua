@@ -5402,7 +5402,7 @@ local tbl =
 						data = 
 						{
 							aType = "Lua",
-							actionLua = "local s={start=Now(),bossID=eventArgs.entityID,stage=0,waterWaves=0,records={},nextPoll=0}\ndata.frog_fru_apoc=s\ns.keys={\"T1\",\"T2\",\"H1\",\"H2\",\"M1\",\"M2\",\"R1\",\"R2\"}\nfunction s.flex(records)\n local swapS,swapD={},{}\n for category=0,3 do\n  local a,b={},{}\n  for i,key in ipairs(s.keys) do\n   if records[key].water==category then\n    local bucket=i<=4 and a or b;bucket[#bucket+1]=key\n   end\n  end\n  if #a+#b~=2 then return false end\n  if #a==2 then swapS[#swapS+1]=a[1] end\n  if #b==2 then swapD[#swapD+1]=b[1] end\n end\n if #swapS~=#swapD then return false end\n local rank={};for i,key in ipairs(s.keys) do rank[key]=i;records[key].slot=key;records[key].group=i<=4 and 1 or 2 end\n table.sort(swapS,function(a,b)return rank[a]<rank[b]end)\n table.sort(swapD,function(a,b)return rank[a]<rank[b]end)\n for i,a in ipairs(swapS) do\n  local b=swapD[i]\n  records[a].slot=b;records[a].group=2\n  records[b].slot=a;records[b].group=1\n end\n if FrogFRUDrawSettings and FrogFRUDrawSettings.region==\"JP\" then\n  local priority={\"M1\",\"M2\",\"T1\",\"T2\",\"R1\",\"H1\",\"R2\",\"H2\"}\n  local slots={{\"T1\",\"T2\",\"H1\",\"H2\"},{\"M1\",\"M2\",\"R1\",\"R2\"}}\n  local nextSlot={1,1}\n  for _,role in ipairs(priority) do\n   local group=records[role].group\n   records[role].slot=slots[group][nextSlot[group]]\n   nextSlot[group]=nextSlot[group]+1\n  end\n end\n return true\nend\nfunction s.lightPattern(lights)\n local center,outer\n for _,a in pairs(lights) do\n  local r=(a.pos.x-100)^2+(a.pos.z-100)^2\n  if r<1 then center=a elseif r>100 and r<250 then outer=a end\n end\n if not center or not outer then return false end\n local radial=math.atan2(outer.pos.x-100,outer.pos.z-100)\n local delta=(outer.pos.h-radial+math.pi)%(2*math.pi)-math.pi\n if math.abs(math.abs(delta)-math.pi/2)>0.2 then return false end\n s.startHeading=center.pos.h;s.rotation=delta/2\n local angle=s.startHeading-s.rotation\n local x,z=math.sin(angle),math.cos(angle)\n if x>0.01 or (math.abs(x)<=0.01 and z>0) then x=-x;z=-z end\n if FrogFRUDrawSettings and FrogFRUDrawSettings.region==\"JP\" then\n  local east,south=outer.pos.x-100,outer.pos.z-100\n  if south>0.1 or (math.abs(south)<=0.1 and east>0) then radial=radial+math.pi end\n  x,z=math.sin(radial-s.rotation),math.cos(radial-s.rotation)\n end\n s.supportX=x;s.supportZ=z\n return true\nend\nfunction s.capture()\n if not AnyoneCore then return false end\n local members=AnyoneCore.Roster.members()\n local party=AnyoneCore.API.getAgnosticPartyList()\n local me=TensorCore.mGetPlayer()\n if not me or type(members)~=\"table\" or type(party)~=\"table\" then return false end\n local records,used={},{}\n local wet=0\n for i,key in ipairs(s.keys) do\n  local m=members[key]\n  if not m or not m.job or not m.name then return false end\n  local a,count=nil,0\n  for _,p in pairs(party) do if p.name==m.name and p.job==m.job then a=p;count=count+1 end end\n  if count==0 then\n   local rosterCount=0\n   for _,other in pairs(members) do if other.job==m.job then rosterCount=rosterCount+1 end end\n   if rosterCount==1 then for _,p in pairs(party) do if p.job==m.job then a=p;count=count+1 end end end\n  end\n  if count~=1 or used[a.id] then return false end\n  used[a.id]=true\n  local water=TensorCore.getBuff(a,2461)\n  if water then wet=wet+1 end\n  records[key]={id=a.id,waterEnd=water and Now()+water.duration*1000 or nil,water=water and (water.duration<16 and 1 or water.duration<33 and 2 or 3) or 0,\n   group=i<=4 and 1 or 2,slot=key}\n  if a.id==me.id then s.myRole=key end\n end\n if not s.myRole then return false end\n s.initialRecords=records\n if not s.waterAssigned or Now()-s.waterAssigned>5000 or wet~=6 then return false end\n if not s.flex(records) then return false end\n s.records=records;s.ready=true\n for _,v in pairs(records)do if v.water==1 and v.waterEnd then s.firstWaterAt=s.firstWaterAt and math.min(s.firstWaterAt,v.waterEnd) or v.waterEnd end end\n return true\nend\nfunction s.eruptionPoint(key)\n local ux,uz=s.supportX,s.supportZ\n local support=key:sub(1,1)==\"T\" or key:sub(1,1)==\"H\"\n if not support then ux=-ux;uz=-uz end\n local role=key:sub(1,1);local g1=key:sub(2,2)==\"1\"\n if role==\"H\" or role==\"R\" then\n  local side=g1 and 1 or -1\n  return 100+19*(math.cos(math.pi/12)*ux-side*math.sin(math.pi/12)*uz),100+19*(math.cos(math.pi/12)*uz+side*math.sin(math.pi/12)*ux)\n end\n local alt=(s.rotation<0 and not g1) or (s.rotation>0 and g1)\n if alt then\n  local c,t=math.cos(s.rotation),math.sin(s.rotation)\n  ux,uz=c*ux-t*uz,t*ux+c*uz\n end\n local radius=alt and (s.apocWaves or 0)>=2 and 4.5 or 9.5\n return 100+radius*ux,100+radius*uz\nend\nfunction s.baitPoint(me)\n if not s.startHeading then return end\n if not s.baitX then\n  local a=s.startHeading+math.pi/2\n  local bx,bz=17*math.sin(a),17*math.cos(a)\n  if (me.pos.x-100-bx)^2+(me.pos.z-100-bz)^2>(me.pos.x-100+bx)^2+(me.pos.z-100+bz)^2 then bx=-bx;bz=-bz end\n  s.baitX=100+bx;s.baitZ=100+bz\n end\n return s.baitX,s.baitZ\nend\nfunction s.poll()\n local now=Now()\n if now<s.nextPoll then return end\n s.nextPoll=now+100;s.keepVisible=true;s.destination=nil;s.spots=nil\n if s.baitPreview then s.baitPreview.active=false end\n local me=TensorCore.mGetPlayer()\n if not me or me.hp.current<=0 or s.done or now-s.start>65000 then return end\n if not s.ready then\n  s.capture()\n  if not s.ready and (s.stage~=0 or not s.initialRecords) then return end\n end\n local records=s.ready and s.records or s.initialRecords\n local r=records and s.myRole and records[s.myRole]\n if not r then return end\n local prefs=FrogFRUDrawSettings or {bait=\"T1\",kb=true,mode=\"Tether\"}\n if prefs.mode==\"Disabled\" or (prefs.styleFor and prefs.styleFor(\"apoc\")==\"Disabled\") then return end\n local dance=data.frog_fru_arrow_casts and data.frog_fru_arrow_casts[40181]\n local danceStarted=dance and dance.at>=s.start and dance.at<=now\n local slot=r.slot\n local box={H1={-8,-2},T1={-5,-2},H2={-8,2},T2={-5,2},M2={5,-2},R2={8,-2},M1={5,2},R1={8,2}}\n local spirit={H1={-14,-8},T1={-5,-8},H2={-14,8},T2={-5,8},M2={5,-8},R2={14,-8},M1={5,8},R1={14,8}}\n if prefs.region==\"EU\" then\n  spirit={T1={-2,-7},T2={-7,-2},H1={-2,-15},H2={-15,-2},M1={7,2},M2={2,7},R1={15,2},R2={2,15}}\n end\n if prefs.region==\"JP\" then\n  local early={T1={-2.7,-9.3},T2={-6.6,-6.7},H1={-5.8,-13.2},H2={-10.1,-10.6},M1={1.6,6.9},M2={5.5,4},R1={4.8,10.3},R2={9,7.4}}\n  spirit=s.stage==0 and early or {T1={2,-8},T2={-5.7,-3},H1={-2.8,-16.1},H2={-11.2,-11.6},M1={0,8},M2={8.4,3.8},R1={4.8,16.1},R2={13.6,11.1}}\n  for index,key in ipairs(s.keys) do\n   box[key]=index<=4 and {-6,-8.5} or {5,9.8}\n  end\n end\n local x,z,label\n if s.stage==0 then\n  if not s.ready then\n   local point=spirit[s.myRole]\n   s.destination={x=100+point[1],y=.07,z=100+point[2],label=\"Stay spread: wait for water\"}\n   return\n  end\n  local firstGroup=r.group==1\n  if prefs.region==\"EU\" then\n   local wx,wy,wz,active=Argus.getWaymarkInfo(firstGroup and 5 or 7)\n   if active then x,z=wx,wz else x,z=firstGroup and 93 or 107,firstGroup and 93 or 107 end\n  elseif prefs.region==\"JP\" then\n   x,z=firstGroup and 94 or 105,firstGroup and 91.5 or 109.8\n  else x,z=firstGroup and 93.5 or 106.5,100 end\n  label=s.ready and \"First water stack; flex applied\" or (firstGroup and \"Supports: preposition; wait for water\" or \"DPS: preposition; wait for water\")\n elseif s.stage==1 then\n  local p=spirit[slot];x=100+p[1];z=100+p[2];label=\"Spirit Taker spread\"\n  s.spots={}\n  for _,key in ipairs(s.keys)do local r=records[key];if r then local p=spirit[r.slot];s.spots[#s.spots+1]={x=100+p[1],z=100+p[2]}end end\n else\n  if not s.supportX then s.lightPattern(TensorCore.entityList(\"contentid=2011391\")) end\n  if not s.supportX then s.reason=\"Waiting for Apoc light entities\";return end\n  local perma=prefs.region==\"EU\" or prefs.region==\"JP\" or prefs.region==\"Elemental\"\n  local spreadRole=perma and r.slot or s.myRole\n  local originalSupport=spreadRole:sub(1,1)==\"T\" or spreadRole:sub(1,1)==\"H\"\n  local ux,uz=s.supportX,s.supportZ\n  if (s.stage==2 and not originalSupport) or (s.stage~=2 and r.group==2) then ux=-ux;uz=-uz end\n  if s.stage==2 then\n   x,z=s.eruptionPoint(spreadRole)\n   s.spots={}\n   for _,key in ipairs(s.keys)do local px,pz=s.eruptionPoint(perma and records[key].slot or key);s.spots[#s.spots+1]={x=px,z=pz}end\n   label=\"Static Dark Eruption spread\"\n  elseif s.stage==3 or s.stage==4 then\n   x=100+4.5*ux;z=100+4.5*uz;label=\"Water stack; flex applied\"\n   if s.stage==4 and s.myRole==prefs.bait and danceStarted then\n    x,z=s.baitPoint(me);label=\"Bait Darkest Dance\"\n    if x and not s.baitNowSpoken then s.baitNowSpoken=true;FrogFRUDrawSettings.callout(\"Bait now\") end\n   end\n  elseif s.stage==5 or s.stage==6 then\n   local boss=TensorCore.mGetEntity(s.bossID)\n   if not boss then return end\n   local dx,dz=100-boss.pos.x,100-boss.pos.z\n   local length=math.sqrt(dx*dx+dz*dz)\n   if length<5 then return end\n   dx=dx/length;dz=dz/length\n   local angle=(r.group==1 and 1 or -1)*math.pi*5/36\n   local c,t=math.cos(angle),math.sin(angle)\n   local vx,vz=c*dx-t*dz,t*dx+c*dz\n   if s.stage==5 then x=boss.pos.x+3*vx;z=boss.pos.z+3*vz;label=\"Knockback side; flex applied\"\n   else x=boss.pos.x+9.5*vx;z=boss.pos.z+9.5*vz;label=\"Final water stack; flex applied\" end\n  end\n end\n if x then s.reason=nil;s.destination={x=x,y=0.07,z=z,label=label} end\n if s.stage==3 and s.myRole==prefs.bait and danceStarted and s.destination then\n  local waterAt\n  for _,record in pairs(records)do\n   if record.group==r.group and record.water==2 and record.waterEnd then waterAt=record.waterEnd;break end\n  end\n  if waterAt and now>=math.max(waterAt-3000,dance.at) then\n   local bx,bz=s.baitPoint(me)\n   if bx then\n    local p=s.baitPreview\n    if not p then p={origin={pos={}},stage=\"dance-preview\",keepVisible=true,arrowHoldAfterDeadline=true};s.baitPreview=p end\n    p.active=true;p.x=bx;p.y=.07;p.z=bz;p.arrowDeadline=dance.deadline\n    p.origin.pos.x=x;p.origin.pos.y=.07;p.origin.pos.z=z\n    p.heading=math.atan2(bx-x,bz-z)\n    if not s.waitStackSpoken then s.waitStackSpoken=true;FrogFRUDrawSettings.callout(\"Wait for stack\") end\n   end\n  end\n end\nend\nself.used=true\n",
+							actionLua = "local s={start=Now(),bossID=eventArgs.entityID,stage=0,waterWaves=0,records={},nextPoll=0}\ndata.frog_fru_apoc=s\ns.keys={\"T1\",\"T2\",\"H1\",\"H2\",\"M1\",\"M2\",\"R1\",\"R2\"}\nfunction s.flex(records)\n local swapS,swapD={},{}\n for category=0,3 do\n  local a,b={},{}\n  for i,key in ipairs(s.keys) do\n   if records[key].water==category then\n    local bucket=i<=4 and a or b;bucket[#bucket+1]=key\n   end\n  end\n  if #a+#b~=2 then return false end\n  if #a==2 then swapS[#swapS+1]=a[1] end\n  if #b==2 then swapD[#swapD+1]=b[1] end\n end\n if #swapS~=#swapD then return false end\n local rank={};for i,key in ipairs(s.keys) do rank[key]=i;records[key].slot=key;records[key].group=i<=4 and 1 or 2 end\n table.sort(swapS,function(a,b)return rank[a]<rank[b]end)\n table.sort(swapD,function(a,b)return rank[a]<rank[b]end)\n for i,a in ipairs(swapS) do\n  local b=swapD[i]\n  records[a].slot=b;records[a].group=2\n  records[b].slot=a;records[b].group=1\n end\n if FrogFRUDrawSettings and FrogFRUDrawSettings.region==\"JP\" then\n  local priority={\"M1\",\"M2\",\"T1\",\"T2\",\"R1\",\"H1\",\"R2\",\"H2\"}\n  local slots={{\"T1\",\"T2\",\"H1\",\"H2\"},{\"M1\",\"M2\",\"R1\",\"R2\"}}\n  local nextSlot={1,1}\n  for _,role in ipairs(priority) do\n   local group=records[role].group\n   records[role].slot=slots[group][nextSlot[group]]\n   nextSlot[group]=nextSlot[group]+1\n  end\n end\n return true\nend\nfunction s.lightPattern(lights)\n local center,outer\n local jp=FrogFRUDrawSettings and FrogFRUDrawSettings.region==\"JP\"\n if jp then\n  outer=s.jpLight\n else\n  for _,a in pairs(lights) do\n   local r=(a.pos.x-100)^2+(a.pos.z-100)^2\n   if r<1 then center=a elseif r>100 and r<250 then outer=a end\n  end\n end\n if not outer or (not jp and not center) then return false end\n local radial=math.atan2(outer.pos.x-100,outer.pos.z-100)\n local delta=(outer.pos.h-radial+math.pi)%(2*math.pi)-math.pi\n if math.abs(math.abs(delta)-math.pi/2)>0.2 then return false end\n s.startHeading=jp and radial or center.pos.h;s.rotation=delta/2\n local angle=s.startHeading-s.rotation\n local x,z=math.sin(angle),math.cos(angle)\n if x>0.01 or (math.abs(x)<=0.01 and z>0) then x=-x;z=-z end\n if FrogFRUDrawSettings and FrogFRUDrawSettings.region==\"JP\" then\n  local east,south=outer.pos.x-100,outer.pos.z-100\n  if south>0.1 or (math.abs(south)<=0.1 and east>0) then radial=radial+math.pi end\n  x,z=math.sin(radial-s.rotation),math.cos(radial-s.rotation)\n end\n s.supportX=x;s.supportZ=z\n return true\nend\nfunction s.capture()\n if not AnyoneCore then return false end\n local members=AnyoneCore.Roster.members()\n local party=AnyoneCore.API.getAgnosticPartyList()\n local me=TensorCore.mGetPlayer()\n if not me or type(members)~=\"table\" or type(party)~=\"table\" then return false end\n local records,used={},{}\n local wet=0\n for i,key in ipairs(s.keys) do\n  local m=members[key]\n  if not m or not m.job or not m.name then return false end\n  local a,count=nil,0\n  for _,p in pairs(party) do if p.name==m.name and p.job==m.job then a=p;count=count+1 end end\n  if count==0 then\n   local rosterCount=0\n   for _,other in pairs(members) do if other.job==m.job then rosterCount=rosterCount+1 end end\n   if rosterCount==1 then for _,p in pairs(party) do if p.job==m.job then a=p;count=count+1 end end end\n  end\n  if count~=1 or used[a.id] then return false end\n  used[a.id]=true\n  local water=TensorCore.getBuff(a,2461)\n  if water then wet=wet+1 end\n  records[key]={id=a.id,waterEnd=water and Now()+water.duration*1000 or nil,water=water and (water.duration<16 and 1 or water.duration<33 and 2 or 3) or 0,\n   group=i<=4 and 1 or 2,slot=key}\n  if a.id==me.id then s.myRole=key end\n end\n if not s.myRole then return false end\n s.initialRecords=records\n if not s.waterAssigned or Now()-s.waterAssigned>5000 or wet~=6 then return false end\n if not s.flex(records) then return false end\n s.records=records;s.ready=true\n for _,v in pairs(records)do if v.water==1 and v.waterEnd then s.firstWaterAt=s.firstWaterAt and math.min(s.firstWaterAt,v.waterEnd) or v.waterEnd end end\n return true\nend\nfunction s.eruptionPoint(key)\n local ux,uz=s.supportX,s.supportZ\n local support=key:sub(1,1)==\"T\" or key:sub(1,1)==\"H\"\n if not support then ux=-ux;uz=-uz end\n local role=key:sub(1,1);local g1=key:sub(2,2)==\"1\"\n if role==\"H\" or role==\"R\" then\n  local side=g1 and 1 or -1\n  return 100+19*(math.cos(math.pi/12)*ux-side*math.sin(math.pi/12)*uz),100+19*(math.cos(math.pi/12)*uz+side*math.sin(math.pi/12)*ux)\n end\n local alt=(s.rotation<0 and not g1) or (s.rotation>0 and g1)\n if alt then\n  local c,t=math.cos(s.rotation),math.sin(s.rotation)\n  ux,uz=c*ux-t*uz,t*ux+c*uz\n end\n local radius=alt and (s.apocWaves or 0)>=2 and 4.5 or 9.5\n return 100+radius*ux,100+radius*uz\nend\nfunction s.baitPoint(me)\n if not s.startHeading then return end\n if not s.baitX then\n  local a=s.startHeading+math.pi/2\n  local bx,bz=17*math.sin(a),17*math.cos(a)\n  if (me.pos.x-100-bx)^2+(me.pos.z-100-bz)^2>(me.pos.x-100+bx)^2+(me.pos.z-100+bz)^2 then bx=-bx;bz=-bz end\n  s.baitX=100+bx;s.baitZ=100+bz\n end\n return s.baitX,s.baitZ\nend\nfunction s.poll()\n local now=Now()\n if now<s.nextPoll then return end\n s.nextPoll=now+100;s.keepVisible=true;s.destination=nil;s.spots=nil\n if s.baitPreview then s.baitPreview.active=false end\n local me=TensorCore.mGetPlayer()\n if not me or me.hp.current<=0 or s.done or now-s.start>65000 then return end\n if not s.ready then\n  s.capture()\n  if not s.ready and (s.stage~=0 or not s.initialRecords) then return end\n end\n local records=s.ready and s.records or s.initialRecords\n local r=records and s.myRole and records[s.myRole]\n if not r then return end\n local prefs=FrogFRUDrawSettings or {bait=\"T1\",kb=true,mode=\"Tether\"}\n if prefs.mode==\"Disabled\" or (prefs.styleFor and prefs.styleFor(\"apoc\")==\"Disabled\") then return end\n local dance=data.frog_fru_arrow_casts and data.frog_fru_arrow_casts[40181]\n local danceStarted=dance and dance.at>=s.start and dance.at<=now\n local slot=r.slot\n local box={H1={-8,-2},T1={-5,-2},H2={-8,2},T2={-5,2},M2={5,-2},R2={8,-2},M1={5,2},R1={8,2}}\n local spirit={H1={-14,-8},T1={-5,-8},H2={-14,8},T2={-5,8},M2={5,-8},R2={14,-8},M1={5,8},R1={14,8}}\n if prefs.region==\"EU\" then\n  spirit={T1={-2,-7},T2={-7,-2},H1={-2,-15},H2={-15,-2},M1={7,2},M2={2,7},R1={15,2},R2={2,15}}\n end\n if prefs.region==\"JP\" then\n  local early={T1={-2.7,-9.3},T2={-6.6,-6.7},H1={-5.8,-13.2},H2={-10.1,-10.6},M1={1.6,6.9},M2={5.5,4},R1={4.8,10.3},R2={9,7.4}}\n  spirit=s.stage==0 and early or {T1={2,-8},T2={-5.7,-3},H1={-2.8,-16.1},H2={-11.2,-11.6},M1={0,8},M2={8.4,3.8},R1={4.8,16.1},R2={13.6,11.1}}\n  for index,key in ipairs(s.keys) do\n   box[key]=index<=4 and {-6,-8.5} or {5,9.8}\n  end\n end\n local x,z,label\n if s.stage==0 then\n  if not s.ready then\n   local point=spirit[s.myRole]\n   s.destination={x=100+point[1],y=.07,z=100+point[2],label=\"Stay spread: wait for water\"}\n   return\n  end\n  local firstGroup=r.group==1\n  if prefs.region==\"EU\" then\n   local wx,wy,wz,active=Argus.getWaymarkInfo(firstGroup and 5 or 7)\n   if active then x,z=wx,wz else x,z=firstGroup and 93 or 107,firstGroup and 93 or 107 end\n  elseif prefs.region==\"JP\" then\n   x,z=firstGroup and 94 or 105,firstGroup and 91.5 or 109.8\n  else x,z=firstGroup and 93.5 or 106.5,100 end\n  label=s.ready and \"First water stack; flex applied\" or (firstGroup and \"Supports: preposition; wait for water\" or \"DPS: preposition; wait for water\")\n elseif s.stage==1 then\n  local p=spirit[slot];x=100+p[1];z=100+p[2];label=\"Spirit Taker spread\"\n  s.spots={}\n  for _,key in ipairs(s.keys)do local r=records[key];if r then local p=spirit[r.slot];s.spots[#s.spots+1]={x=100+p[1],z=100+p[2]}end end\n else\n  if not s.supportX then s.lightPattern(prefs.region==\"JP\" and {} or TensorCore.entityList(\"contentid=2011391\")) end\n  if not s.supportX then s.reason=\"Waiting for Apoc light entities\";return end\n  local perma=prefs.region==\"EU\" or prefs.region==\"JP\" or prefs.region==\"Elemental\"\n  local spreadRole=perma and r.slot or s.myRole\n  local originalSupport=spreadRole:sub(1,1)==\"T\" or spreadRole:sub(1,1)==\"H\"\n  local ux,uz=s.supportX,s.supportZ\n  if (s.stage==2 and not originalSupport) or (s.stage~=2 and r.group==2) then ux=-ux;uz=-uz end\n  if s.stage==2 then\n   x,z=s.eruptionPoint(spreadRole)\n   s.spots={}\n   for _,key in ipairs(s.keys)do local px,pz=s.eruptionPoint(perma and records[key].slot or key);s.spots[#s.spots+1]={x=px,z=pz}end\n   label=\"Static Dark Eruption spread\"\n  elseif s.stage==3 or s.stage==4 then\n   x=100+4.5*ux;z=100+4.5*uz;label=\"Water stack; flex applied\"\n   if s.stage==4 and s.myRole==prefs.bait and danceStarted then\n    x,z=s.baitPoint(me);label=\"Bait Darkest Dance\"\n    if x and not s.baitNowSpoken then s.baitNowSpoken=true;FrogFRUDrawSettings.callout(\"Bait now\") end\n   end\n  elseif s.stage==5 or s.stage==6 then\n   local boss=TensorCore.mGetEntity(s.bossID)\n   if not boss then return end\n   local dx,dz=100-boss.pos.x,100-boss.pos.z\n   local length=math.sqrt(dx*dx+dz*dz)\n   if length<5 then return end\n   dx=dx/length;dz=dz/length\n   local angle=(r.group==1 and 1 or -1)*math.pi*5/36\n   local c,t=math.cos(angle),math.sin(angle)\n   local vx,vz=c*dx-t*dz,t*dx+c*dz\n   if s.stage==5 then x=boss.pos.x+3*vx;z=boss.pos.z+3*vz;label=\"Knockback side; flex applied\"\n   else x=boss.pos.x+9.5*vx;z=boss.pos.z+9.5*vz;label=\"Final water stack; flex applied\" end\n  end\n end\n if x then s.reason=nil;s.destination={x=x,y=0.07,z=z,label=label} end\n if s.stage==3 and s.myRole==prefs.bait and danceStarted and s.destination then\n  local waterAt\n  for _,record in pairs(records)do\n   if record.group==r.group and record.water==2 and record.waterEnd then waterAt=record.waterEnd;break end\n  end\n  if waterAt and now>=math.max(waterAt-3000,dance.at) then\n   local bx,bz=s.baitPoint(me)\n   if bx then\n    local p=s.baitPreview\n    if not p then p={origin={pos={}},stage=\"dance-preview\",keepVisible=true,arrowHoldAfterDeadline=true};s.baitPreview=p end\n    p.active=true;p.x=bx;p.y=.07;p.z=bz;p.arrowDeadline=dance.deadline\n    p.origin.pos.x=x;p.origin.pos.y=.07;p.origin.pos.z=z\n    p.heading=math.atan2(bx-x,bz-z)\n    if not s.waitStackSpoken then s.waitStackSpoken=true;FrogFRUDrawSettings.callout(\"Wait for stack\") end\n   end\n  end\n end\nend\nself.used=true\n",
 							conditions = 
 							{
 								
@@ -5845,6 +5845,135 @@ local tbl =
 				timerEndOffset = 60,
 				uuid = "70e59782-21d2-7dd2-9619-031a8dcb8d5c",
 				version = 2,
+			},
+		},
+		[10] = {
+			["data"] = {
+				["actions"] = {
+					[1] = {
+						["data"] = {
+							["aType"] = "Lua",
+							["actionLua"] = "local s=data.frog_fru_apoc\nif s and not s.done and not s.jpLight and Now()-s.start<=65000 then\n local light=TensorCore.mGetEntity(eventArgs.entityID)\n if light and light.pos then\n  local x,z=light.pos.x,light.pos.z\n  local r=(x-100)^2+(z-100)^2\n  if r>100 and r<250 then\n   s.jpLight={pos={x=x,z=z,h=light.pos.h}}\n   s.nextPoll=0\n  end\n end\nend\nself.used=true",
+							["conditions"] = {
+								[1] = {
+									[1] = "a271d717-a6d0-3978-9268-cf730d762161",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "0309f45f-a3cc-23f6-b3f5-423dbf43977f",
+									[2] = true,
+								},
+								[3] = {
+									[1] = "63d84984-86ff-b230-99a5-3181b416957c",
+									[2] = true,
+								},
+								[4] = {
+									[1] = "644664e1-3305-85aa-9b71-4f9cc84c491a",
+									[2] = true,
+								},
+							},
+							["name"] = "Record starting light 16",
+							["uuid"] = "78f626c2-902f-8f58-86ab-6d28604e3124",
+							["version"] = 2.1,
+						},
+					},
+					[2] = {
+						["data"] = {
+							["aType"] = "Lua",
+							["actionLua"] = "local s=data.frog_fru_apoc\nif s and not s.done and not s.jpLight and Now()-s.start<=65000 then\n local light=TensorCore.mGetEntity(eventArgs.entityID)\n if light and light.pos then\n  local x,z=light.pos.x,light.pos.z\n  local r=(x-100)^2+(z-100)^2\n  if r>100 and r<250 then\n   s.jpLight={pos={x=x,z=z,h=light.pos.h}}\n   s.nextPoll=0\n  end\n end\nend\nself.used=true",
+							["conditions"] = {
+								[1] = {
+									[1] = "a271d717-a6d0-3978-9268-cf730d762161",
+									[2] = true,
+								},
+								[2] = {
+									[1] = "0309f45f-a3cc-23f6-b3f5-423dbf43977f",
+									[2] = true,
+								},
+								[3] = {
+									[1] = "02fbe7c5-cce6-5db1-8772-b38e1eec3caa",
+									[2] = true,
+								},
+								[4] = {
+									[1] = "644664e1-3305-85aa-9b71-4f9cc84c491a",
+									[2] = true,
+								},
+							},
+							["name"] = "Record starting light 64",
+							["uuid"] = "89049c7f-d552-4671-8209-4be77495d4ac",
+							["version"] = 2.1,
+						},
+					},
+				},
+				["conditions"] = {
+					[1] = {
+						["data"] = {
+							["category"] = "Event",
+							["dequeueIfLuaFalse"] = true,
+							["eventArgOptionType"] = 2,
+							["eventEntityContentID"] = 2011391,
+							["name"] = "Apoc light",
+							["uuid"] = "a271d717-a6d0-3978-9268-cf730d762161",
+							["version"] = 3,
+						},
+					},
+					[2] = {
+						["data"] = {
+							["category"] = "Event",
+							["comparator"] = 3,
+							["dequeueIfLuaFalse"] = true,
+							["eventArgType"] = 2,
+							["eventIntValue"] = 4,
+							["name"] = "Light pulse",
+							["uuid"] = "0309f45f-a3cc-23f6-b3f5-423dbf43977f",
+							["version"] = 3,
+						},
+					},
+					[3] = {
+						["data"] = {
+							["category"] = "Event",
+							["comparator"] = 3,
+							["dequeueIfLuaFalse"] = true,
+							["eventArgType"] = 3,
+							["eventIntValue"] = 16,
+							["name"] = "Pulse 16",
+							["uuid"] = "63d84984-86ff-b230-99a5-3181b416957c",
+							["version"] = 3,
+						},
+					},
+					[4] = {
+						["data"] = {
+							["category"] = "Event",
+							["comparator"] = 3,
+							["dequeueIfLuaFalse"] = true,
+							["eventArgType"] = 3,
+							["eventIntValue"] = 64,
+							["name"] = "Pulse 64",
+							["uuid"] = "02fbe7c5-cce6-5db1-8772-b38e1eec3caa",
+							["version"] = 3,
+						},
+					},
+					[5] = {
+						["data"] = {
+							["category"] = "Lua",
+							["conditionLua"] = "return FrogFRUDrawSettings~=nil and FrogFRUDrawSettings.region==\"JP\"",
+							["name"] = "JP preset",
+							["uuid"] = "644664e1-3305-85aa-9b71-4f9cc84c491a",
+							["version"] = 3,
+						},
+					},
+				},
+				["displayPath"] = "P3 Apocalypse",
+				["eventType"] = 19,
+				["loop"] = true,
+				["mechanicTime"] = 604.5,
+				["name"] = "[Apoc] Record JP starting light",
+				["timeRange"] = true,
+				["timelineIndex"] = 141,
+				["timerEndOffset"] = 35,
+				["timerStartOffset"] = -2,
+				["uuid"] = "3f4b3d6f-e9ff-d46c-aa50-296acab5f1e1",
+				["version"] = 2,
 			},
 		},
 	},
