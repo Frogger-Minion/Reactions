@@ -4277,6 +4277,11 @@ local tbl =
 									"437bd08b-7a29-0985-9480-592f9bfd0d3f",
 									true,
 								},
+								
+								{
+									"f142cc4b-efd9-3e3f-b745-791c0b1f9428",
+									true,
+								},
 							},
 							name = "Remember doom assignment",
 							uuid = "fc054db9-9a5f-6f0c-910e-8620a49de34b",
@@ -4296,6 +4301,20 @@ local tbl =
 							eventBuffID = 2976,
 							name = "Doom 2976",
 							uuid = "437bd08b-7a29-0985-9480-592f9bfd0d3f",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Event",
+							dequeueIfLuaFalse = true,
+							eventArgType = 4,
+							eventBuffKindLose = false,
+							eventBuffKindUpdate = false,
+							name = "Buff Gained",
+							uuid = "f142cc4b-efd9-3e3f-b745-791c0b1f9428",
 							version = 3,
 						},
 					},
@@ -5500,6 +5519,11 @@ local tbl =
 								},
 								
 								{
+									"5f56e374-c3b1-0db3-bcac-aafcb2f6233a",
+									true,
+								},
+								
+								{
 									"2cdb9ee1-0d45-8df5-9f30-bcba233e0d48",
 									true,
 								},
@@ -5533,6 +5557,20 @@ local tbl =
 							conditionLua = "local s=data.frog_vow_v1\nif not s or not s.ready then return false end\nfor _,id in pairs(s.slots) do\n if id==eventArgs.entityID then return true end\nend\nreturn false",
 							name = "Mapped Vow recipient",
 							uuid = "2cdb9ee1-0d45-8df5-9f30-bcba233e0d48",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Event",
+							dequeueIfLuaFalse = true,
+							eventArgType = 4,
+							eventBuffKindLose = false,
+							eventBuffKindUpdate = false,
+							name = "Buff Gained",
+							uuid = "5f56e374-c3b1-0db3-bcac-aafcb2f6233a",
 							version = 3,
 						},
 					},

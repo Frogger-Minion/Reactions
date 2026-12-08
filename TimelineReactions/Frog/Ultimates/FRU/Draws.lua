@@ -2470,12 +2470,17 @@ local tbl =
 						data = 
 						{
 							aType = "Lua",
-							actionLua = "local s=data.frog_fru_sky_prey\nif s then\n if not s.lifted then s.lifted={} end\n s.lifted[eventArgs.entityID]=true\n if eventArgs.buffDuration and eventArgs.buffDuration>0 then\n  s.stackDeadlines=s.stackDeadlines or {};s.stackDeadlines[eventArgs.entityID]=Now()+eventArgs.buffDuration*1000\n end\n s.nextPoll=0\n s.poll()\nend\nself.used=true",
+							actionLua = "local s=data.frog_fru_sky_prey\nif s then\n if not s.lifted then s.lifted={} end\n s.lifted[eventArgs.entityID]=true\n local dur=eventArgs.buffDuration\n if dur and dur<0 and dur>-60 then dur=-dur end\n if dur and dur>0 then\n  s.stackDeadlines=s.stackDeadlines or {};s.stackDeadlines[eventArgs.entityID]=Now()+dur*1000\n end\n s.nextPoll=0\n s.poll()\nend\nself.used=true",
 							conditions = 
 							{
 								
 								{
 									"fdad43a3-4f41-4719-a21b-a18644d62474",
+									true,
+								},
+								
+								{
+									"ce9062f3-8b4e-0811-a2e8-8cf1cc6312a3",
 									true,
 								},
 							},
@@ -2497,6 +2502,19 @@ local tbl =
 							eventBuffID = 2304,
 							name = "Floating Fetters",
 							uuid = "fdad43a3-4f41-4719-a21b-a18644d62474",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Event",
+							dequeueIfLuaFalse = true,
+							eventArgType = 4,
+							eventBuffKindLose = false,
+							name = "Buff Gained/Updated",
+							uuid = "ce9062f3-8b4e-0811-a2e8-8cf1cc6312a3",
 							version = 3,
 						},
 					},
@@ -2849,12 +2867,17 @@ local tbl =
 						data = 
 						{
 							aType = "Lua",
-							actionLua = "local s=data.frog_fru_faith\nif s and s.active and eventArgs.buffDuration and eventArgs.buffDuration>0 then\n for i=1,4 do\n  if s.targets[i]==eventArgs.entityID then\n   s.deadlines=s.deadlines or {};s.deadlines[eventArgs.entityID]=Now()+eventArgs.buffDuration*1000\n   break\n  end\n end\nend\nself.used=true",
+							actionLua = "local s=data.frog_fru_faith\nlocal dur=eventArgs.buffDuration\nif dur and dur<0 and dur>-60 then dur=-dur end\nif s and s.active and dur and dur>0 then\n for i=1,4 do\n  if s.targets[i]==eventArgs.entityID then\n   s.deadlines=s.deadlines or {};s.deadlines[eventArgs.entityID]=Now()+dur*1000\n   break\n  end\n end\nend\nself.used=true",
 							conditions = 
 							{
 								
 								{
 									"8084ef16-5390-8179-8c21-84b7c43d00be",
+									true,
+								},
+								
+								{
+									"67d22cb9-88e5-3cdb-8add-042401f9438a",
 									true,
 								},
 							},
@@ -2876,6 +2899,19 @@ local tbl =
 							eventBuffID = 2304,
 							name = "Floating Fetters",
 							uuid = "8084ef16-5390-8179-8c21-84b7c43d00be",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Event",
+							dequeueIfLuaFalse = true,
+							eventArgType = 4,
+							eventBuffKindLose = false,
+							name = "Buff Gained/Updated",
+							uuid = "67d22cb9-88e5-3cdb-8add-042401f9438a",
 							version = 3,
 						},
 					},
@@ -4347,12 +4383,17 @@ local tbl =
 						data = 
 						{
 							aType = "Lua",
-							actionLua = "local s=data.frog_fru_lr_end\nlocal prefs=FrogFRUDrawSettings\nif not s or not s.active or not prefs or prefs.lr==false or prefs.styleFor(\"lr\")==\"Disabled\" then self.used=true return end\nlocal player=TensorCore.mGetEntity(eventArgs.entityID)\nlocal buff=player and TensorCore.getBuff(player,4159)\nif not player or not player.alive or not buff or buff.duration<=0 then self.used=true return end\nif s.stackShapes[player.id] then Argus.deleteTimedShape(s.stackShapes[player.id]) end\nlocal flags=Argus2.RenderFlags.FLAG_RENDER_OVERLAY+Argus2.RenderFlags.FLAG_WARP_TERRAIN\nlocal drawer=TensorCore.getStaticDrawer(0x6040E080,1,0,flags)\ns.stackShapes[player.id]=drawer:addTimedCircleOnEnt(math.min(buff.duration*1000,17000),player.id,5,0,false,true,flags)\nself.used=true",
+							actionLua = "local s=data.frog_fru_lr_end\nlocal prefs=FrogFRUDrawSettings\nif not s or not s.active or not prefs or prefs.lr==false or prefs.styleFor(\"lr\")==\"Disabled\" then self.used=true return end\nlocal player=TensorCore.mGetEntity(eventArgs.entityID)\nlocal buff=player and TensorCore.getBuff(player,4159)\nlocal dur=(buff and buff.duration) or eventArgs.buffDuration\nif dur and dur<0 and dur>-60 then dur=-dur end\nif not player or not player.alive or not buff or not dur or dur<=0 then self.used=true return end\nif s.stackShapes[player.id] then Argus.deleteTimedShape(s.stackShapes[player.id]) end\nlocal flags=Argus2.RenderFlags.FLAG_RENDER_OVERLAY+Argus2.RenderFlags.FLAG_WARP_TERRAIN\nlocal drawer=TensorCore.getStaticDrawer(0x6040E080,1,0,flags)\ns.stackShapes[player.id]=drawer:addTimedCircleOnEnt(math.min(dur*1000,17000),player.id,5,0,false,true,flags)\nself.used=true",
 							conditions = 
 							{
 								
 								{
 									"803056a2-63ba-1e1b-b93d-223215ecc4da",
+									true,
+								},
+								
+								{
+									"1910eabc-dc92-fcd8-b986-596569c8aed3",
 									true,
 								},
 							},
@@ -4369,10 +4410,24 @@ local tbl =
 						data = 
 						{
 							category = "Event",
+							dequeueIfLuaFalse = true,
 							eventArgType = 2,
 							eventBuffID = 4159,
 							name = "Weight of Light",
 							uuid = "803056a2-63ba-1e1b-b93d-223215ecc4da",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Event",
+							dequeueIfLuaFalse = true,
+							eventArgType = 4,
+							eventBuffKindLose = false,
+							name = "Buff Gained/Updated",
+							uuid = "1910eabc-dc92-fcd8-b986-596569c8aed3",
 							version = 3,
 						},
 					},

@@ -370,7 +370,7 @@ local tbl =
 						data = 
 						{
 							aType = "Lua",
-							actionLua = "local s=data.frogEnuoBlmSim\nlocal player=TensorCore.mGetPlayer()\nif not s or not player or eventArgs.entityID~=player.id then self.used=true return end\nlocal now=TensorCore.API.TensorACR.getAutoSimTime()\nlocal duration=eventArgs.buffDuration\nif duration>0 and eventArgs.buffID==3523 then\n local key=s.stage==\"final\"and \"freeze2\"or \"freeze1\"\n s.movementActual[key]={now,now+duration};s.rebuildMovement()\nelseif duration>0 and eventArgs.buffID==4562 then\n -- Chains prohibits movement, not casting. Forecast the dodge only after it expires.\n local key=s.stage==\"final\"and \"meltdownOut2\"or \"meltdownOut1\"\n s.movementActual[key]={now+duration+0.05,now+math.max(duration+0.25,6.2)}\n s.rebuildMovement()\nend\nself.used=true\n",
+							actionLua = "local s=data.frogEnuoBlmSim\nif not s then self.used=true return end\nlocal duration=eventArgs.buffDuration\nif duration and duration<0 and duration>-60 then duration=-duration end\nif not duration or duration<=0 then self.used=true return end\nlocal now=TensorCore.API.TensorACR.getAutoSimTime()\nif eventArgs.buffID==3523 then\n local key=s.stage==\"final\"and \"freeze2\"or \"freeze1\"\n s.movementActual[key]={now,now+duration};s.rebuildMovement()\nelseif eventArgs.buffID==4562 then\n -- Chains prohibits movement, not casting. Forecast the dodge only after it expires.\n local key=s.stage==\"final\"and \"meltdownOut2\"or \"meltdownOut1\"\n s.movementActual[key]={now+duration+0.05,now+math.max(duration+0.25,6.2)}\n s.rebuildMovement()\nend\nself.used=true\n",
 							conditions = 
 							{
 								
@@ -381,6 +381,16 @@ local tbl =
 								
 								{
 									"8f13608d-9556-0924-ad14-e20a769c63bb",
+									true,
+								},
+								
+								{
+									"c9981567-115d-d477-bbeb-3e9db4fa634c",
+									true,
+								},
+								
+								{
+									"8af28109-f03b-561f-a68d-a3da9f7618ae",
 									true,
 								},
 							},
@@ -416,9 +426,35 @@ local tbl =
 							version = 3,
 						},
 					},
+					
+					{
+						data = 
+						{
+							category = "Event",
+							dequeueIfLuaFalse = true,
+							eventArgType = 4,
+							eventBuffKindLose = false,
+							name = "Buff Gained/Updated",
+							uuid = "c9981567-115d-d477-bbeb-3e9db4fa634c",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Lua",
+							conditionLua = "local p=TensorCore.mGetPlayer()\nreturn p~=nil and eventArgs.entityID==p.id and (eventArgs.buffID==3523 or eventArgs.buffID==4562)",
+							dequeueIfLuaFalse = true,
+							name = "Own Freeze or Chains",
+							uuid = "8af28109-f03b-561f-a68d-a3da9f7618ae",
+							version = 3,
+						},
+					},
 				},
 				displayPath = "BLM AutoSim",
 				eventType = 8,
+				loop = true,
 				mechanicTime = 14.2,
 				name = "[AutoSim] Own freeze and Meltdown movement",
 				timeRange = true,

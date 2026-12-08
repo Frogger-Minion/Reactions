@@ -1,10 +1,10 @@
-local tbl =
+local tbl = 
 {
-
+	
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -13,9 +13,9 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -24,20 +24,20 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"84c28b09-89b7-d643-9096-a3c34c497a07",
 									true,
@@ -50,11 +50,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							buffCheckType = 2,
 							buffID = 91,
@@ -76,25 +76,25 @@ local tbl =
 			},
 			inheritedIndex = 10,
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 7538,
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"40d0ff4d-51ce-36ed-99ea-357665a014db",
 									true,
 								},
-
+								
 								{
 									"43fe59c8-75af-0a0d-9811-1f33d11b5ed0",
 									true,
@@ -109,11 +109,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Event",
 							eventArgType = 2,
@@ -123,9 +123,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Event",
 							eventArgOptionType = 2,
@@ -146,36 +146,36 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							actionID = 7531,
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"2bb695f3-a4ba-8411-9e09-d72f5cf41944",
 									true,
 								},
-
+								
 								{
 									"6d4d5118-1c75-74a5-9846-2373172e28cd",
 									true,
 								},
-
+								
 								{
 									"4511ca96-dbc4-b62d-b89c-38106578d6f8",
 									true,
 								},
-
+								
 								{
 									"498288f7-1176-67e1-a605-0aea12da5ae7",
 									true,
@@ -188,30 +188,30 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 46,
 							atomicPriority = true,
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"2bb695f3-a4ba-8411-9e09-d72f5cf41944",
 									true,
 								},
-
+								
 								{
 									"6d4d5118-1c75-74a5-9846-2373172e28cd",
 									true,
 								},
-
+								
 								{
 									"935713ad-f375-f1b0-bd2e-b3231fe2f523",
 									true,
 								},
-
+								
 								{
 									"498288f7-1176-67e1-a605-0aea12da5ae7",
 									true,
@@ -224,29 +224,29 @@ local tbl =
 						},
 						inheritedIndex = 2,
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 7533,
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"2bb695f3-a4ba-8411-9e09-d72f5cf41944",
 									true,
 								},
-
+								
 								{
 									"6d4d5118-1c75-74a5-9846-2373172e28cd",
 									true,
 								},
-
+								
 								{
 									"40d23191-49f2-8f4a-9df0-22dc2ae559c7",
 									true,
 								},
-
+								
 								{
 									"498288f7-1176-67e1-a605-0aea12da5ae7",
 									true,
@@ -258,30 +258,30 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 46,
 							atomicPriority = true,
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"2bb695f3-a4ba-8411-9e09-d72f5cf41944",
 									true,
 								},
-
+								
 								{
 									"6d4d5118-1c75-74a5-9846-2373172e28cd",
 									true,
 								},
-
+								
 								{
 									"935713ad-f375-f1b0-bd2e-b3231fe2f523",
 									true,
 								},
-
+								
 								{
 									"98f04ba2-a8ea-f9d5-8d46-b0a586ce1a29",
 									true,
@@ -293,29 +293,29 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 7533,
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"2bb695f3-a4ba-8411-9e09-d72f5cf41944",
 									true,
 								},
-
+								
 								{
 									"6d4d5118-1c75-74a5-9846-2373172e28cd",
 									true,
 								},
-
+								
 								{
 									"40d23191-49f2-8f4a-9df0-22dc2ae559c7",
 									true,
 								},
-
+								
 								{
 									"98f04ba2-a8ea-f9d5-8d46-b0a586ce1a29",
 									true,
@@ -327,30 +327,30 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 7387,
 							atomicPriority = true,
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"2bb695f3-a4ba-8411-9e09-d72f5cf41944",
 									true,
 								},
-
+								
 								{
 									"6d4d5118-1c75-74a5-9846-2373172e28cd",
 									true,
 								},
-
+								
 								{
 									"70cda44e-ef11-c179-adf4-120c10e86680",
 									true,
 								},
-
+								
 								{
 									"5b5162e1-378f-74b7-9350-55daa625c52d",
 									true,
@@ -362,31 +362,31 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "Lua",
 							acrOptionType = "Hold Action",
 							actionLua = "local release=eventArgs.timeQueued+(eventArgs.time+8)*1000\nTensorCore.API.TensorACR.holdActionUntil(7389,release,1)\ndata.frog_war_early_prepull_holds=true\nself.used=true",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"2bb695f3-a4ba-8411-9e09-d72f5cf41944",
 									true,
 								},
-
+								
 								{
 									"6d4d5118-1c75-74a5-9846-2373172e28cd",
 									true,
 								},
-
+								
 								{
 									"828b6395-17f8-bfe9-9038-587b26aa7c54",
 									true,
 								},
-
+								
 								{
 									"98f04ba2-a8ea-f9d5-8d46-b0a586ce1a29",
 									true,
@@ -399,31 +399,31 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "Lua",
 							acrOptionType = "Hold Action",
 							actionLua = "local release=eventArgs.timeQueued+(eventArgs.time+16)*1000\nTensorCore.API.TensorACR.holdActionUntil(25753,release,1)\ndata.frog_war_early_prepull_holds=true\nself.used=true",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"2bb695f3-a4ba-8411-9e09-d72f5cf41944",
 									true,
 								},
-
+								
 								{
 									"6d4d5118-1c75-74a5-9846-2373172e28cd",
 									true,
 								},
-
+								
 								{
 									"828b6395-17f8-bfe9-9038-587b26aa7c54",
 									true,
 								},
-
+								
 								{
 									"98f04ba2-a8ea-f9d5-8d46-b0a586ce1a29",
 									true,
@@ -436,24 +436,24 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "Misc",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"2bb695f3-a4ba-8411-9e09-d72f5cf41944",
 									true,
 								},
-
+								
 								{
 									"4511ca96-dbc4-b62d-b89c-38106578d6f8",
 									true,
 								},
-
+								
 								{
 									"498288f7-1176-67e1-a605-0aea12da5ae7",
 									true,
@@ -466,24 +466,24 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "Misc",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"2bb695f3-a4ba-8411-9e09-d72f5cf41944",
 									true,
 								},
-
+								
 								{
 									"4511ca96-dbc4-b62d-b89c-38106578d6f8",
 									true,
 								},
-
+								
 								{
 									"98f04ba2-a8ea-f9d5-8d46-b0a586ce1a29",
 									true,
@@ -496,31 +496,31 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "Lua",
 							acrOptionType = "Hold Action",
 							actionLua = "local release=eventArgs.timeQueued+(eventArgs.time+2)*1000\nTensorCore.API.TensorACR.holdActionUntil(52,release,2)\ndata.frog_war_early_prepull_holds=true\nself.used=true",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"2bb695f3-a4ba-8411-9e09-d72f5cf41944",
 									true,
 								},
-
+								
 								{
 									"6d4d5118-1c75-74a5-9846-2373172e28cd",
 									true,
 								},
-
+								
 								{
 									"828b6395-17f8-bfe9-9038-587b26aa7c54",
 									true,
 								},
-
+								
 								{
 									"98f04ba2-a8ea-f9d5-8d46-b0a586ce1a29",
 									true,
@@ -535,11 +535,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Self",
 							conditionType = 8,
@@ -549,9 +549,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
 							filterTargetType = "ContentID",
@@ -561,9 +561,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
 							filterTargetType = "ContentID",
@@ -573,9 +573,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Event",
 							comparator = 2,
@@ -585,9 +585,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Event",
 							comparator = 2,
@@ -597,9 +597,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Event",
 							comparator = 2,
@@ -609,9 +609,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Event",
 							comparator = 2,
@@ -620,9 +620,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
 							filterTargetType = "ContentID",
@@ -632,9 +632,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Event",
 							comparator = 2,
@@ -644,9 +644,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return FFXIV_Common_BotRunning == true",
@@ -667,9 +667,9 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Local fixes",
@@ -677,26 +677,26 @@ local tbl =
 			},
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "Lua",
 							actionLua = "local now=Now()\nTensorCore.API.TensorACR.holdActionUntil(52,now,2)\nTensorCore.API.TensorACR.holdActionUntil(7389,now,1)\nTensorCore.API.TensorACR.holdActionUntil(25753,now,1)\ndata.frog_war_early_prepull_holds=nil\nself.used=true",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"4dea4005-982f-37ec-accb-905b29b10912",
 									true,
 								},
-
+								
 								{
 									"77418b96-2030-b92e-8aa8-5438dc50a2e2",
 									true,
@@ -709,11 +709,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Self",
 							conditionType = 13,
@@ -724,9 +724,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return data.frog_war_early_prepull_holds==true",
@@ -748,11 +748,11 @@ local tbl =
 			},
 		},
 	},
-
+	
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -761,26 +761,26 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "Hold Jumps",
 				uuid = "d4b73af4-7769-8531-8314-2cc0b710c2df",
 				version = 2,
 			},
 			inheritedObjectUUID = "9678637d-ab47-8452-a185-03b5b3593b33",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				enabled = false,
 			},
 		},
 	},
-
+	
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -789,20 +789,20 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"9ac9e9d5-e66f-172d-8c9d-18030f8ed796",
 									true,
@@ -817,11 +817,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							comparator = 2,
@@ -834,14 +834,14 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"e721c555-0101-d892-8a13-782e18848bad",
 									true,
@@ -865,12 +865,12 @@ local tbl =
 				version = 2,
 			},
 		},
-	},
-	[7] =
+	}, 
+	[7] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -880,11 +880,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[8] =
+	[8] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -894,11 +894,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[10] =
+	[10] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -907,9 +907,9 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -918,29 +918,29 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Blade Draw",
 				uuid = "74f308a0-19e4-8422-92c0-e5aaf64df347",
 				version = 2,
 			},
 			inheritedObjectUUID = "60c1eed1-d29b-e477-b273-75945c25583d",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Blade Draw",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_ThrillOfBattle",
@@ -950,7 +950,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 44.8,
@@ -964,20 +964,20 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"192d11e9-b5af-11cb-b659-bd8486c004dc",
 									true,
@@ -990,11 +990,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							comparator = 2,
@@ -1016,15 +1016,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							endIfUsed = true,
@@ -1036,7 +1036,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 44.8,
@@ -1048,11 +1048,11 @@ local tbl =
 			},
 		},
 	},
-	[11] =
+	[11] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -1062,11 +1062,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[12] =
+	[12] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -1076,11 +1076,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[13] =
+	[13] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -1090,11 +1090,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[14] =
+	[14] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -1103,23 +1103,23 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Execution Warning",
 				uuid = "fa3d6061-5449-3f60-bef6-d16985ba8fb8",
 				version = 2,
 			},
 			inheritedObjectUUID = "587d38ef-6dbf-fe1e-865b-f1654686e510",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Execution Warning",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -1128,25 +1128,25 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 7538,
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"8b5b5413-405c-dddc-bee7-1940fad2a06f",
 									true,
 								},
-
+								
 								{
 									"44f62da1-3f7a-98cc-b917-ec98695fe807",
 									true,
@@ -1161,11 +1161,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Event",
 							eventArgType = 2,
@@ -1175,9 +1175,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Event",
 							eventArgOptionType = 2,
@@ -1199,15 +1199,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Holmgang",
@@ -1217,7 +1217,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 69.1,
@@ -1228,15 +1228,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Equilibrium",
@@ -1245,9 +1245,9 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Bloodwhetting",
@@ -1257,7 +1257,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 69.1,
@@ -1271,15 +1271,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							acrOptionType = "Hold Action",
@@ -1292,9 +1292,9 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							acrOptionType = "Hold Action",
@@ -1305,7 +1305,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 69.1,
@@ -1317,11 +1317,11 @@ local tbl =
 			},
 		},
 	},
-	[15] =
+	[15] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -1330,9 +1330,9 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -1341,43 +1341,43 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Symbol Capture",
 				uuid = "1a746914-5bd4-2961-85b6-2ccf16a57141",
 				version = 2,
 			},
 			inheritedObjectUUID = "8586edac-a1b3-98f4-a4de-bf5906381d18",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Symbol Capture",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Symbol Guidance",
 				uuid = "b717c9f9-ba32-3d93-8cc2-2467e2847cd2",
 				version = 2,
 			},
 			inheritedObjectUUID = "a6ea40a2-70cb-f04b-a9ec-b956da1e86a3",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Symbol Guidance",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "Lua",
 							actionLua = "TensorCore.sendParsedChatMessage('/statusoff \"Inner Strength\"')\nself.used = true",
@@ -1387,7 +1387,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 86.2,
@@ -1399,11 +1399,11 @@ local tbl =
 			},
 		},
 	},
-	[16] =
+	[16] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -1412,29 +1412,29 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "Interrupt 2nd if up",
 				uuid = "4be92edc-ddf1-2b99-95d2-8574ead80452",
 				version = 2,
 			},
 			inheritedObjectUUID = "5ae0fa75-4b7f-d85f-b5d2-a4f1aea6df26",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				enabled = false,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							endIfUsed = true,
@@ -1446,7 +1446,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 88.2,
@@ -1458,11 +1458,11 @@ local tbl =
 			},
 		},
 	},
-	[17] =
+	[17] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -1472,11 +1472,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[18] =
+	[18] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -1485,39 +1485,39 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "Interrupt",
 				uuid = "a27aada8-3329-9a0b-ae28-4172c6cd104e",
 				version = 2,
 			},
 			inheritedObjectUUID = "206a46c8-36c3-38c5-a988-045d41807bfb",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				enabled = false,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 7538,
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"fb014904-a7fc-e54e-8914-02bea883c7cd",
 									true,
 								},
-
+								
 								{
 									"8b088a14-26b3-faa6-9e00-fc434f0e1e83",
 									true,
@@ -1532,11 +1532,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Event",
 							eventArgType = 2,
@@ -1546,9 +1546,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Event",
 							eventArgOptionType = 2,
@@ -1571,11 +1571,11 @@ local tbl =
 			},
 		},
 	},
-	[21] =
+	[21] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -1585,22 +1585,22 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[23] =
+	[23] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"351a7414-ff5f-e8a4-9cb0-6f2f850989fa",
 									true,
@@ -1615,11 +1615,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							comparator = 2,
@@ -1632,14 +1632,14 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"bf773e3d-47e5-280d-8876-02d75f463b35",
 									true,
@@ -1652,9 +1652,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							conditionType = 2,
@@ -1676,11 +1676,11 @@ local tbl =
 			},
 		},
 	},
-	[24] =
+	[24] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -1690,22 +1690,22 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[25] =
+	[25] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"8a052370-3658-3fcb-b91c-206ea08a24fb",
 									true,
@@ -1719,11 +1719,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							channelCheckSpellID = 25316,
@@ -1734,9 +1734,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							channelCheckTimeRemain = 3,
@@ -1749,9 +1749,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							comparator = 2,
@@ -1763,24 +1763,24 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"2bfbeca9-432d-c8da-8e2a-366b5d120306",
 									true,
 								},
-
+								
 								{
 									"ad13f61c-25fa-0c37-9a02-1557587d6bbb",
 									true,
 								},
-
+								
 								{
 									"fa1b30b8-46cc-f8c2-916b-ca44e50d8d48",
 									true,
@@ -1805,11 +1805,11 @@ local tbl =
 			},
 		},
 	},
-	[26] =
+	[26] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -1819,17 +1819,17 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[27] =
+	[27] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							endIfUsed = true,
@@ -1840,7 +1840,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 210,
@@ -1852,11 +1852,11 @@ local tbl =
 			},
 		},
 	},
-	[29] =
+	[29] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -1866,17 +1866,17 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[31] =
+	[31] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							endIfUsed = true,
@@ -1890,7 +1890,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 225.9,
@@ -1902,11 +1902,11 @@ local tbl =
 			},
 		},
 	},
-	[35] =
+	[35] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -1916,11 +1916,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[36] =
+	[36] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -1930,11 +1930,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[38] =
+	[38] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -1943,9 +1943,9 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -1955,11 +1955,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[40] =
+	[40] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -1969,11 +1969,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[43] =
+	[43] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -1982,15 +1982,15 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Holmgang",
@@ -2000,7 +2000,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 306.4,
@@ -2011,15 +2011,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Bloodwhetting",
@@ -2029,7 +2029,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 306.4,
@@ -2040,15 +2040,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Equilibrium",
@@ -2058,7 +2058,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 306.4,
@@ -2070,11 +2070,11 @@ local tbl =
 			},
 		},
 	},
-	[45] =
+	[45] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -2083,9 +2083,9 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -2094,15 +2094,15 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Hotbar_ShirkOT",
@@ -2112,7 +2112,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 317.5,
@@ -2122,9 +2122,9 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog",
@@ -2133,11 +2133,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[46] =
+	[46] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -2146,15 +2146,15 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Hotbar_StormsEye",
@@ -2167,7 +2167,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 320.6,
@@ -2178,21 +2178,21 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							acrOptionType = "Hold Action",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"3aa41e1d-0da6-4835-b60f-f401e404dcfa",
 									true,
@@ -2206,11 +2206,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							actionCDValue = 31.3,
 							actionID = 52,
@@ -2231,15 +2231,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Hotbar_ReleaseDefiance",
@@ -2250,7 +2250,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 320.6,
@@ -2261,15 +2261,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Hotbar_Onslaught",
@@ -2279,7 +2279,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				loop = true,
@@ -2293,11 +2293,11 @@ local tbl =
 			},
 		},
 	},
-	[49] =
+	[49] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -2307,11 +2307,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[50] =
+	[50] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -2320,23 +2320,23 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "Draw line to Warrior for alignment",
 				uuid = "b2438d75-da67-faba-bf97-f166eb692fd4",
 				version = 2,
 			},
 			inheritedObjectUUID = "85f754e5-a6fa-3aee-88cb-1b9ce885c7d1",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				enabled = false,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -2345,57 +2345,57 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Tether Capture",
 				uuid = "36857bb0-bb9c-abe1-bdeb-a669ccd1c8cb",
 				version = 2,
 			},
 			inheritedObjectUUID = "05a626e0-a6e5-8337-b4df-85aaf4f08d2f",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Tether Capture",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Knight Guidance",
 				uuid = "6fd4e933-0bfc-efe3-993b-cbe1fda8ff80",
 				version = 2,
 			},
 			inheritedObjectUUID = "52ad2556-54fb-1211-8925-7b8a895ed059",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Knight Guidance",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Defamation Capture",
 				uuid = "e8f6734a-2479-7237-af5a-c4a0e39d7566",
 				version = 2,
 			},
 			inheritedObjectUUID = "ab430d1d-e935-6288-909f-9fda143ffeb4",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Defamation Capture",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Hotbar_Sprint",
@@ -2405,7 +2405,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 335.3,
@@ -2415,15 +2415,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_ShakeItOff",
@@ -2433,7 +2433,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 335.3,
@@ -2444,17 +2444,17 @@ local tbl =
 			},
 		},
 	},
-	[54] =
+	[54] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Bloodwhetting",
@@ -2464,7 +2464,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 346.8,
@@ -2476,17 +2476,17 @@ local tbl =
 			},
 		},
 	},
-	[55] =
+	[55] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Rampart",
@@ -2496,7 +2496,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 348.9,
@@ -2507,15 +2507,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Damnation",
@@ -2525,7 +2525,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 348.9,
@@ -2536,15 +2536,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_ThrillOfBattle",
@@ -2554,7 +2554,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 348.9,
@@ -2566,11 +2566,11 @@ local tbl =
 			},
 		},
 	},
-	[56] =
+	[56] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -2580,11 +2580,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[57] =
+	[57] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -2593,15 +2593,15 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Reprisal",
@@ -2611,11 +2611,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
 							filterTargetType = "ContentID",
@@ -2634,20 +2634,20 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"58e75949-b16f-b4bc-b920-5b1d3d47b407",
 									true,
@@ -2661,11 +2661,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
 							filterTargetType = "ContentID",
@@ -2685,11 +2685,11 @@ local tbl =
 			},
 		},
 	},
-	[58] =
+	[58] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -2699,17 +2699,17 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[62] =
+	[62] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Hotbar_Provoke",
@@ -2719,7 +2719,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 374.6,
@@ -2729,15 +2729,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Hotbar_Defiance",
@@ -2747,7 +2747,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 374.6,
@@ -2759,11 +2759,11 @@ local tbl =
 			},
 		},
 	},
-	[64] =
+	[64] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -2772,9 +2772,9 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -2783,82 +2783,82 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Flex Capture",
 				uuid = "e88a9d9a-fc1a-f29e-b1f0-e39bf53c31a1",
 				version = 2,
 			},
 			inheritedObjectUUID = "11f879ce-31b8-c5ff-b031-b1e7b4f637f3",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Flex Capture",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Flex Tether",
 				uuid = "225fac77-d6d1-d22f-913c-a1448279de42",
 				version = 2,
 			},
 			inheritedObjectUUID = "4303064e-5ceb-e4e2-92fd-d41e4472795e",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Flex Tether",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Predictive Capture",
 				uuid = "df7fe0d0-f8eb-43e0-9d84-8093cc4ac797",
 				version = 2,
 			},
 			inheritedObjectUUID = "8fe74c06-fd1a-6294-b637-aa9e1e29ea7d",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Predictive Capture",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Predictive Cutouts",
 				uuid = "6d664d8e-5c27-cebd-a42a-d7181cf3abb2",
 				version = 2,
 			},
 			inheritedObjectUUID = "85dccc92-0e0c-fedc-9848-393300427559",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Predictive Cutouts",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Sword Capture",
 				uuid = "e75dcd73-3159-1575-9d74-3a112570377d",
 				version = 2,
 			},
 			inheritedObjectUUID = "cc0414f0-aecf-112f-8446-ba032223805a",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Sword Capture",
 			},
 		},
 	},
-	[65] =
+	[65] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -2867,15 +2867,15 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Hotbar_StormsEye",
@@ -2888,7 +2888,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 388.7,
@@ -2900,21 +2900,21 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							acrOptionType = "Hold Action",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"8eb29322-0eda-2361-a0b9-4a37e758e40b",
 									true,
@@ -2928,11 +2928,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							actionCDValue = 50.5,
 							actionID = 52,
@@ -2953,15 +2953,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_ForceAOE",
@@ -2971,7 +2971,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 388.7,
@@ -2982,15 +2982,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_ForceAOE",
@@ -3001,7 +3001,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 388.7,
@@ -3011,15 +3011,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Hotbar_Onslaught",
@@ -3029,7 +3029,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				loop = true,
@@ -3042,30 +3042,30 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 16465,
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"fb19cd3c-40a4-1ca0-8a64-d3d69f492a8b",
 									true,
 								},
-
+								
 								{
 									"7fd5d150-6a86-f34d-a382-c88b8b13b0eb",
 									true,
 								},
-
+								
 								{
 									"582257ea-0d54-560a-8378-189639c57528",
 									true,
@@ -3077,29 +3077,29 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 3549,
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"fb19cd3c-40a4-1ca0-8a64-d3d69f492a8b",
 									true,
 								},
-
+								
 								{
 									"7fd5d150-6a86-f34d-a382-c88b8b13b0eb",
 									true,
 								},
-
+								
 								{
 									"582257ea-0d54-560a-8378-189639c57528",
 									false,
 								},
-
+								
 								{
 									"f7c91536-7da3-a830-9e72-c883ced32747",
 									false,
@@ -3112,16 +3112,16 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Self",
 							conditionType = 14,
 							dequeueIfLuaFalse = true,
-							jobIDList =
+							jobIDList = 
 							{
 								21,
 							},
@@ -3130,9 +3130,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Self",
 							conditionType = 6,
@@ -3142,9 +3142,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							buffID = 1897,
 							category = "Self",
@@ -3153,9 +3153,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							buffID = 1177,
 							category = "Self",
@@ -3176,11 +3176,11 @@ local tbl =
 			},
 		},
 	},
-	[66] =
+	[66] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -3190,11 +3190,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[68] =
+	[68] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -3203,9 +3203,9 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -3214,26 +3214,26 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Orb Cutouts",
 				uuid = "2cdf5fa8-17ce-fc6a-8f73-a0f80bd7afc4",
 				version = 2,
 			},
 			inheritedObjectUUID = "14d46326-3012-9e0a-b3eb-969d25e1f037",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Orb Cutouts",
 			},
 		},
 	},
-	[70] =
+	[70] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -3242,26 +3242,26 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "Draw Tower Splits",
 				uuid = "88691000-90f0-6905-9305-ae6d329c02b2",
 				version = 2,
 			},
 			inheritedObjectUUID = "01a71a79-c32d-a5aa-9ce1-d95e77569110",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				displayPath = "store\\anyone\\dsw\\universal",
 			},
 		},
 	},
-	[71] =
+	[71] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -3270,68 +3270,68 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] First Tower Guidance",
 				uuid = "112d788c-f1d1-141c-8815-99da9166a39d",
 				version = 2,
 			},
 			inheritedObjectUUID = "f18b26ef-d7aa-1e0e-b741-b6ecc895ac05",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] First Tower Guidance",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Meteor Capture",
 				uuid = "81c44a23-b046-79d7-9e6f-5e320b8dbc43",
 				version = 2,
 			},
 			inheritedObjectUUID = "498c2fd9-a02e-6116-9369-2e3a0cfc0c9c",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Meteor Capture",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Role Guidance",
 				uuid = "38b26f7c-8d58-a117-a0a0-d96e8a899cee",
 				version = 2,
 			},
 			inheritedObjectUUID = "7b4a11b0-76e6-6cbe-8c69-aaf2050b2095",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Role Guidance",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Tower Capture",
 				uuid = "d7848b2a-6f9a-d413-b679-937d4aa9d081",
 				version = 2,
 			},
 			inheritedObjectUUID = "4dde1532-92e5-0a36-94a9-9e9d4c181757",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Tower Capture",
 			},
 		},
 	},
-	[72] =
+	[72] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -3340,9 +3340,9 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -3351,26 +3351,26 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Final Tower Guidance",
 				uuid = "c3e1eeda-23f1-d13f-aa29-193ff9dd4581",
 				version = 2,
 			},
 			inheritedObjectUUID = "1c044c55-6bb8-9ccd-a337-8f72be56725b",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Final Tower Guidance",
 			},
 		},
 	},
-	[73] =
+	[73] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -3380,17 +3380,17 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[75] =
+	[75] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "Lua",
 							actionLua = "TensorCore.sendParsedChatMessage('/p KNOCKBACK RESIST <se.2>')\nself.used = true",
@@ -3400,7 +3400,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				enabled = false,
@@ -3417,11 +3417,11 @@ local tbl =
 			},
 		},
 	},
-	[80] =
+	[80] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -3431,22 +3431,22 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[81] =
+	[81] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 7389,
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"87fb4033-d102-4166-90c2-d83fd6a19fd4",
 									true,
@@ -3458,14 +3458,14 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 7389,
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"b391cd3d-33e0-9718-bc1e-509467371ffc",
 									true,
@@ -3478,11 +3478,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							buffCheckType = 3,
 							buffDuration = 10,
@@ -3493,9 +3493,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return TensorReactions_CurrentTimer>=436.7",
@@ -3515,11 +3515,11 @@ local tbl =
 			},
 		},
 	},
-	[82] =
+	[82] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -3528,9 +3528,9 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -3539,15 +3539,15 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 7387,
 							atomicPriority = true,
@@ -3557,7 +3557,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 439.2,
@@ -3567,21 +3567,21 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							acrOptionType = "Hold Action",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"9e9cb498-9743-4958-a2bd-5addb14dff29",
 									true,
@@ -3594,16 +3594,16 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Self",
 							conditionType = 14,
 							dequeueIfLuaFalse = true,
-							jobIDList =
+							jobIDList = 
 							{
 								21,
 							},
@@ -3623,11 +3623,11 @@ local tbl =
 			},
 		},
 	},
-	[84] =
+	[84] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -3636,20 +3636,20 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"6fc56c7f-4ac4-65bb-852a-5fa43feaa34b",
 									true,
@@ -3662,11 +3662,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							comparator = 2,
@@ -3692,20 +3692,20 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"833a6849-328a-c28f-b3a9-5d21553f52e1",
 									true,
@@ -3718,16 +3718,16 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"d781c4fb-2b9e-2b91-af8e-10ac0752573c",
 									true,
@@ -3740,9 +3740,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							comparator = 2,
@@ -3766,20 +3766,20 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"669778be-1193-2cea-bcd0-87c3831275fa",
 									true,
@@ -3792,16 +3792,16 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"ee37af8b-5266-9d92-a22a-51c304b746ab",
 									true,
@@ -3814,9 +3814,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							comparator = 2,
@@ -3838,15 +3838,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_ShakeItOff",
@@ -3857,7 +3857,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 452.7,
@@ -3868,25 +3868,25 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"61edfc80-de05-bc5d-8b0c-c8ab94ed25fb",
 									true,
 								},
-
+								
 								{
 									"613b1da9-c943-f8d2-821c-550e5ba9d717",
 									true,
@@ -3899,11 +3899,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Event",
 							dequeueIfLuaFalse = true,
@@ -3914,9 +3914,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Event",
 							dequeueIfLuaFalse = true,
@@ -3941,11 +3941,11 @@ local tbl =
 			},
 		},
 	},
-	[86] =
+	[86] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -3954,9 +3954,9 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -3965,26 +3965,26 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Broad Swings",
 				uuid = "993d5a3a-dc9c-4976-adae-7abd546afab5",
 				version = 2,
 			},
 			inheritedObjectUUID = "6d3b62a4-bd8f-e044-857a-b2c1fd5d91a0",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Broad Swings",
 			},
 		},
 	},
-	[90] =
+	[90] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -3994,11 +3994,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[94] =
+	[94] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -4008,11 +4008,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[97] =
+	[97] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -4021,34 +4021,34 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "Enable Pots",
 				uuid = "30818a06-c6c5-8278-89b5-6e9a39c7bb3d",
 				version = 2,
 			},
 			inheritedObjectUUID = "506114fc-f1ad-74e7-8388-4e3709d36d0a",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				enabled = false,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "Misc",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"9dc56d46-c356-d8da-a534-53924535586b",
 									true,
@@ -4061,14 +4061,14 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 7533,
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"9dc56d46-c356-d8da-a534-53924535586b",
 									true,
@@ -4081,11 +4081,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
 							filterTargetType = "ContentID",
@@ -4104,11 +4104,11 @@ local tbl =
 			},
 		},
 	},
-	[98] =
+	[98] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -4118,11 +4118,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[99] =
+	[99] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -4131,9 +4131,9 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -4142,183 +4142,183 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Assignment Capture",
 				uuid = "036cb772-9e33-6e93-b6c4-50f5f89f2d40",
 				version = 2,
 			},
 			inheritedObjectUUID = "c708edb7-f258-bd67-9977-5fcf2ab1e915",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Assignment Capture",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Line Capture",
 				uuid = "34d3b4c8-8f78-174c-afd3-8736c924bf76",
 				version = 2,
 			},
 			inheritedObjectUUID = "4d909d44-c452-90d7-a3d2-ee3f27e7a0e0",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Line Capture",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Position Tethers",
 				uuid = "3fbc2a67-ab18-1112-bbce-45e5e60e8377",
 				version = 2,
 			},
 			inheritedObjectUUID = "81068bea-b927-c7fc-b131-d9a7c4c8b548",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Position Tethers",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Tower Resolution",
 				uuid = "4000a76d-f3a4-a7d9-8a21-025b0615d738",
 				version = 2,
 			},
 			inheritedObjectUUID = "c6c40ffd-c8d2-8c1f-aed4-027d0ed4b613",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Tower Resolution",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Stack Progress",
 				uuid = "31fdc56c-2c62-e4c9-ad19-95f7be1e1669",
 				version = 2,
 			},
 			inheritedObjectUUID = "1e7ab052-7891-d371-b577-c86ff1e7d1e3",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Stack Progress",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Jump Placement",
 				uuid = "169d67fa-99dc-5027-b81a-f7f4cc1a6d2f",
 				version = 2,
 			},
 			inheritedObjectUUID = "974cf95f-d81a-6279-aaaa-af1c942f23fc",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Jump Placement",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Tower Position",
 				uuid = "a90f11fa-36f8-2dc8-b565-e79bd96738b0",
 				version = 2,
 			},
 			inheritedObjectUUID = "dd27fdd3-0fed-785a-b9fd-1c8be4469367",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Tower Position",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Finalize Assignments",
 				uuid = "9988db2b-8152-9e4c-8c91-2d501ff88d59",
 				version = 2,
 			},
 			inheritedObjectUUID = "adc30783-8745-cb47-94de-1259493b940b",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Finalize Assignments",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Opti] Snapshot Hold",
 				uuid = "fe67e018-92ed-727c-987b-5769c65ab3ad",
 				version = 2,
 			},
 			inheritedObjectUUID = "362531aa-cbc3-b009-9773-ab1c5be72412",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Opti] Snapshot Hold",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Opti] Wipe Cleanup",
 				uuid = "54949d48-c3af-4d15-b0b3-af6797a18298",
 				version = 2,
 			},
 			inheritedObjectUUID = "18c6f631-d6fa-4bec-a7c8-e063bbba23a9",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Opti] Wipe Cleanup",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Opti] Death Cleanup",
 				uuid = "45e37a49-978e-bc38-8b2b-a4ea215e06d8",
 				version = 2,
 			},
 			inheritedObjectUUID = "9917af74-94dd-c335-911b-a6795904b839",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Opti] Death Cleanup",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Geirskogul Lock",
 				uuid = "940abf49-a72a-e2ea-bc9c-a3b33385c4c4",
 				version = 2,
 			},
 			inheritedObjectUUID = "33f648c5-9c49-bafd-98a7-f5289c248869",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Geirskogul Lock",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 7531,
 							uuid = "50b706f0-6400-c14b-b330-8f00f506359f",
@@ -4326,7 +4326,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 620.5,
@@ -4340,15 +4340,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 25751,
 							uuid = "b6a82669-32fc-8ef0-bd75-ac2005b65cef",
@@ -4356,7 +4356,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 620.5,
@@ -4368,11 +4368,11 @@ local tbl =
 			},
 		},
 	},
-	[100] =
+	[100] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -4382,11 +4382,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[101] =
+	[101] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -4395,59 +4395,59 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "Unlock face",
 				uuid = "9a9472ba-cb30-5a7e-b72d-f0cde5134abd",
 				version = 2,
 			},
 			inheritedObjectUUID = "e611b105-6a30-ed4a-b4f9-a26d8fc0c970",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
 						type = "add",
-						value =
+						value = 
 						{
-							data =
+							data = 
 							{
 								name = "",
 								uuid = "2fe86195-f8f9-9b28-a245-209a3bc7f442",
 								version = 2.1,
 							},
 							inheritedObjectUUID = "b6ce802e-807b-f04c-b7a0-041f32f5ee89",
-							inheritedOverwrites =
+							inheritedOverwrites = 
 							{
-								conditions =
+								conditions = 
 								{
-
+									
 									{
 										type = "remove",
-										value =
+										value = 
 										{
 											"da599fc2-7b55-949c-85a4-abec4ad546e1",
 											true,
 										},
 									},
-
+									
 									{
 										position = 1,
 										type = "add",
-										value =
+										value = 
 										{
 											"0e556a1c-13a8-d67c-8fc3-cb47f8d90ca6",
 											true,
 										},
 									},
-
+									
 									{
 										position = 2,
 										type = "add",
-										value =
+										value = 
 										{
 											"da599fc2-7b55-949c-85a4-abec4ad546e1",
 											true,
@@ -4458,14 +4458,14 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
 						type = "add",
-						value =
+						value = 
 						{
-							data =
+							data = 
 							{
 								category = "Lua",
 								conditionLua = "local s=data.frog_dfg_v2\nreturn not (s and s.customHold==true)",
@@ -4478,78 +4478,78 @@ local tbl =
 				},
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "Lock face",
 				uuid = "5e2d20a3-7c42-e79c-86d5-d6e124ec5ded",
 				version = 2,
 			},
 			inheritedObjectUUID = "90347a66-51c4-a45c-b1c0-94a4f7e11766",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
 						type = "add",
-						value =
+						value = 
 						{
-							data =
+							data = 
 							{
 								name = "Lock face towards 1",
 								uuid = "acdb2add-4eb1-304f-aa33-b77eea5670f3",
 								version = 2.1,
 							},
 							inheritedObjectUUID = "ce4fe96d-73c1-87fc-b241-46cf7f5fab22",
-							inheritedOverwrites =
+							inheritedOverwrites = 
 							{
-								conditions =
+								conditions = 
 								{
-
+									
 									{
 										type = "remove",
-										value =
+										value = 
 										{
 											"368b1f3e-eae0-1830-983a-01d248615641",
 											true,
 										},
 									},
-
+									
 									{
 										type = "remove",
-										value =
+										value = 
 										{
 											"076a4d91-5332-a419-8f15-8d39dd521dfc",
 											true,
 										},
 									},
-
+									
 									{
 										position = 1,
 										type = "add",
-										value =
+										value = 
 										{
 											"98d60cfe-cbb4-c62c-99e1-0a8c65dae7e4",
 											true,
 										},
 									},
-
+									
 									{
 										position = 2,
 										type = "add",
-										value =
+										value = 
 										{
 											"368b1f3e-eae0-1830-983a-01d248615641",
 											true,
 										},
 									},
-
+									
 									{
 										position = 3,
 										type = "add",
-										value =
+										value = 
 										{
 											"076a4d91-5332-a419-8f15-8d39dd521dfc",
 											true,
@@ -4559,65 +4559,65 @@ local tbl =
 							},
 						},
 					},
-
+					
 					{
 						type = "add",
-						value =
+						value = 
 						{
-							data =
+							data = 
 							{
 								name = "Lock face away 1",
 								uuid = "86f88466-be8f-47d4-a9db-a21ec001666f",
 								version = 2.1,
 							},
 							inheritedObjectUUID = "7df771cf-100b-8967-a44b-6d96d9786e89",
-							inheritedOverwrites =
+							inheritedOverwrites = 
 							{
-								conditions =
+								conditions = 
 								{
-
+									
 									{
 										type = "remove",
-										value =
+										value = 
 										{
 											"368b1f3e-eae0-1830-983a-01d248615641",
 											true,
 										},
 									},
-
+									
 									{
 										type = "remove",
-										value =
+										value = 
 										{
 											"3f9921c1-d797-d8ed-88b0-eb6bc33fb9b3",
 											true,
 										},
 									},
-
+									
 									{
 										position = 1,
 										type = "add",
-										value =
+										value = 
 										{
 											"98d60cfe-cbb4-c62c-99e1-0a8c65dae7e4",
 											true,
 										},
 									},
-
+									
 									{
 										position = 2,
 										type = "add",
-										value =
+										value = 
 										{
 											"368b1f3e-eae0-1830-983a-01d248615641",
 											true,
 										},
 									},
-
+									
 									{
 										position = 3,
 										type = "add",
-										value =
+										value = 
 										{
 											"3f9921c1-d797-d8ed-88b0-eb6bc33fb9b3",
 											true,
@@ -4628,14 +4628,14 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
 						type = "add",
-						value =
+						value = 
 						{
-							data =
+							data = 
 							{
 								category = "Lua",
 								conditionLua = "local s=data.frog_dfg_v2\nreturn not (s and s.customHold==true)",
@@ -4649,11 +4649,11 @@ local tbl =
 			},
 		},
 	},
-	[102] =
+	[102] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -4663,11 +4663,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[106] =
+	[106] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -4676,78 +4676,78 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "Lock face",
 				uuid = "efe1f2e8-7272-6d63-afa9-35f012ca4802",
 				version = 2,
 			},
 			inheritedObjectUUID = "fda072ee-def8-f366-bf75-8aee6df53bd3",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
 						type = "add",
-						value =
+						value = 
 						{
-							data =
+							data = 
 							{
 								name = "Lock face towards 2",
 								uuid = "72035c25-2117-2447-b214-596991ff4235",
 								version = 2.1,
 							},
 							inheritedObjectUUID = "ce4fe96d-73c1-87fc-b241-46cf7f5fab22",
-							inheritedOverwrites =
+							inheritedOverwrites = 
 							{
-								conditions =
+								conditions = 
 								{
-
+									
 									{
 										type = "remove",
-										value =
+										value = 
 										{
 											"d4ee2e49-78df-cfea-8caf-3fd7a8b15597",
 											true,
 										},
 									},
-
+									
 									{
 										type = "remove",
-										value =
+										value = 
 										{
 											"076a4d91-5332-a419-8f15-8d39dd521dfc",
 											true,
 										},
 									},
-
+									
 									{
 										position = 1,
 										type = "add",
-										value =
+										value = 
 										{
 											"0293d76c-c241-6a2a-994b-3b4b3e84554e",
 											true,
 										},
 									},
-
+									
 									{
 										position = 2,
 										type = "add",
-										value =
+										value = 
 										{
 											"d4ee2e49-78df-cfea-8caf-3fd7a8b15597",
 											true,
 										},
 									},
-
+									
 									{
 										position = 3,
 										type = "add",
-										value =
+										value = 
 										{
 											"076a4d91-5332-a419-8f15-8d39dd521dfc",
 											true,
@@ -4757,65 +4757,65 @@ local tbl =
 							},
 						},
 					},
-
+					
 					{
 						type = "add",
-						value =
+						value = 
 						{
-							data =
+							data = 
 							{
 								name = "Lock face away 2",
 								uuid = "5a33ed9f-bda2-cc35-bbcb-e4ea43bf4ca8",
 								version = 2.1,
 							},
 							inheritedObjectUUID = "7df771cf-100b-8967-a44b-6d96d9786e89",
-							inheritedOverwrites =
+							inheritedOverwrites = 
 							{
-								conditions =
+								conditions = 
 								{
-
+									
 									{
 										type = "remove",
-										value =
+										value = 
 										{
 											"d4ee2e49-78df-cfea-8caf-3fd7a8b15597",
 											true,
 										},
 									},
-
+									
 									{
 										type = "remove",
-										value =
+										value = 
 										{
 											"f12157f5-f1af-1d57-b227-a6fa132f3ddf",
 											true,
 										},
 									},
-
+									
 									{
 										position = 1,
 										type = "add",
-										value =
+										value = 
 										{
 											"0293d76c-c241-6a2a-994b-3b4b3e84554e",
 											true,
 										},
 									},
-
+									
 									{
 										position = 2,
 										type = "add",
-										value =
+										value = 
 										{
 											"d4ee2e49-78df-cfea-8caf-3fd7a8b15597",
 											true,
 										},
 									},
-
+									
 									{
 										position = 3,
 										type = "add",
-										value =
+										value = 
 										{
 											"f12157f5-f1af-1d57-b227-a6fa132f3ddf",
 											true,
@@ -4826,14 +4826,14 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
 						type = "add",
-						value =
+						value = 
 						{
-							data =
+							data = 
 							{
 								category = "Lua",
 								conditionLua = "local s=data.frog_dfg_v2\nreturn not (s and s.customHold==true)",
@@ -4846,59 +4846,59 @@ local tbl =
 				},
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "Unlock face",
 				uuid = "aa3aceb5-7ad1-4913-ba8f-83f10ac23afb",
 				version = 2,
 			},
 			inheritedObjectUUID = "33d7f612-2290-5b67-ad73-40205ec1daae",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
 						type = "add",
-						value =
+						value = 
 						{
-							data =
+							data = 
 							{
 								name = "",
 								uuid = "ed365382-af26-53c3-b7b4-a79a0ff532ad",
 								version = 2.1,
 							},
 							inheritedObjectUUID = "b6ce802e-807b-f04c-b7a0-041f32f5ee89",
-							inheritedOverwrites =
+							inheritedOverwrites = 
 							{
-								conditions =
+								conditions = 
 								{
-
+									
 									{
 										type = "remove",
-										value =
+										value = 
 										{
 											"8d361bbc-39fe-472d-86ff-056b4e5049d2",
 											true,
 										},
 									},
-
+									
 									{
 										position = 1,
 										type = "add",
-										value =
+										value = 
 										{
 											"ef159ff0-be7d-d2a7-aa43-c5a7e34e329a",
 											true,
 										},
 									},
-
+									
 									{
 										position = 2,
 										type = "add",
-										value =
+										value = 
 										{
 											"8d361bbc-39fe-472d-86ff-056b4e5049d2",
 											true,
@@ -4909,14 +4909,14 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
 						type = "add",
-						value =
+						value = 
 						{
-							data =
+							data = 
 							{
 								category = "Lua",
 								conditionLua = "local s=data.frog_dfg_v2\nreturn not (s and s.customHold==true)",
@@ -4930,11 +4930,11 @@ local tbl =
 			},
 		},
 	},
-	[108] =
+	[108] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -4944,11 +4944,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[109] =
+	[109] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -4957,59 +4957,59 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "Unlock face",
 				uuid = "f4a7ab5c-98b4-a8fe-8a5e-5f52285a9bb6",
 				version = 2,
 			},
 			inheritedObjectUUID = "090974f5-c3e4-e365-b0cf-4527515bd6ab",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
 						type = "add",
-						value =
+						value = 
 						{
-							data =
+							data = 
 							{
 								name = "",
 								uuid = "3b670f20-f7b2-3f16-8057-220efedf4a89",
 								version = 2.1,
 							},
 							inheritedObjectUUID = "b6ce802e-807b-f04c-b7a0-041f32f5ee89",
-							inheritedOverwrites =
+							inheritedOverwrites = 
 							{
-								conditions =
+								conditions = 
 								{
-
+									
 									{
 										type = "remove",
-										value =
+										value = 
 										{
 											"da599fc2-7b55-949c-85a4-abec4ad546e1",
 											true,
 										},
 									},
-
+									
 									{
 										position = 1,
 										type = "add",
-										value =
+										value = 
 										{
 											"402ab549-6aea-34b0-bf55-a8943204220b",
 											true,
 										},
 									},
-
+									
 									{
 										position = 2,
 										type = "add",
-										value =
+										value = 
 										{
 											"da599fc2-7b55-949c-85a4-abec4ad546e1",
 											true,
@@ -5020,14 +5020,14 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
 						type = "add",
-						value =
+						value = 
 						{
-							data =
+							data = 
 							{
 								category = "Lua",
 								conditionLua = "local s=data.frog_dfg_v2\nreturn not (s and s.customHold==true)",
@@ -5040,78 +5040,78 @@ local tbl =
 				},
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "Lock face",
 				uuid = "e06c0718-7628-dae5-a8ee-fc2f7759a608",
 				version = 2,
 			},
 			inheritedObjectUUID = "58ca87de-c205-7ef6-b022-7b3e386ec1eb",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
 						type = "add",
-						value =
+						value = 
 						{
-							data =
+							data = 
 							{
 								name = "Lock face towards 3",
 								uuid = "2974d3a5-d181-7e2a-930b-7d328de1e529",
 								version = 2.1,
 							},
 							inheritedObjectUUID = "ce4fe96d-73c1-87fc-b241-46cf7f5fab22",
-							inheritedOverwrites =
+							inheritedOverwrites = 
 							{
-								conditions =
+								conditions = 
 								{
-
+									
 									{
 										type = "remove",
-										value =
+										value = 
 										{
 											"368b1f3e-eae0-1830-983a-01d248615641",
 											true,
 										},
 									},
-
+									
 									{
 										type = "remove",
-										value =
+										value = 
 										{
 											"076a4d91-5332-a419-8f15-8d39dd521dfc",
 											true,
 										},
 									},
-
+									
 									{
 										position = 1,
 										type = "add",
-										value =
+										value = 
 										{
 											"49aeed35-730a-169a-8905-01ce8d6a04a7",
 											true,
 										},
 									},
-
+									
 									{
 										position = 2,
 										type = "add",
-										value =
+										value = 
 										{
 											"368b1f3e-eae0-1830-983a-01d248615641",
 											true,
 										},
 									},
-
+									
 									{
 										position = 3,
 										type = "add",
-										value =
+										value = 
 										{
 											"076a4d91-5332-a419-8f15-8d39dd521dfc",
 											true,
@@ -5121,65 +5121,65 @@ local tbl =
 							},
 						},
 					},
-
+					
 					{
 						type = "add",
-						value =
+						value = 
 						{
-							data =
+							data = 
 							{
 								name = "Lock face away 3",
 								uuid = "818309b0-0ce1-f781-b583-5e3878089588",
 								version = 2.1,
 							},
 							inheritedObjectUUID = "7df771cf-100b-8967-a44b-6d96d9786e89",
-							inheritedOverwrites =
+							inheritedOverwrites = 
 							{
-								conditions =
+								conditions = 
 								{
-
+									
 									{
 										type = "remove",
-										value =
+										value = 
 										{
 											"368b1f3e-eae0-1830-983a-01d248615641",
 											true,
 										},
 									},
-
+									
 									{
 										type = "remove",
-										value =
+										value = 
 										{
 											"3f9921c1-d797-d8ed-88b0-eb6bc33fb9b3",
 											true,
 										},
 									},
-
+									
 									{
 										position = 1,
 										type = "add",
-										value =
+										value = 
 										{
 											"49aeed35-730a-169a-8905-01ce8d6a04a7",
 											true,
 										},
 									},
-
+									
 									{
 										position = 2,
 										type = "add",
-										value =
+										value = 
 										{
 											"368b1f3e-eae0-1830-983a-01d248615641",
 											true,
 										},
 									},
-
+									
 									{
 										position = 3,
 										type = "add",
-										value =
+										value = 
 										{
 											"3f9921c1-d797-d8ed-88b0-eb6bc33fb9b3",
 											true,
@@ -5190,14 +5190,14 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
 						type = "add",
-						value =
+						value = 
 						{
-							data =
+							data = 
 							{
 								category = "Lua",
 								conditionLua = "local s=data.frog_dfg_v2\nreturn not (s and s.customHold==true)",
@@ -5211,11 +5211,11 @@ local tbl =
 			},
 		},
 	},
-	[110] =
+	[110] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -5225,11 +5225,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[111] =
+	[111] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -5238,15 +5238,15 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							endIfUsed = true,
@@ -5257,7 +5257,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 651.9,
@@ -5269,15 +5269,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							endIfUsed = true,
@@ -5288,7 +5288,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 651.9,
@@ -5302,17 +5302,17 @@ local tbl =
 			},
 		},
 	},
-	[116] =
+	[116] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Bloodwhetting",
@@ -5322,7 +5322,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 664.9,
@@ -5334,11 +5334,11 @@ local tbl =
 			},
 		},
 	},
-	[117] =
+	[117] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -5347,15 +5347,15 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							acrOptionType = "Hold Action",
@@ -5368,9 +5368,9 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							acrOptionType = "Hold Action",
@@ -5381,7 +5381,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 669.8,
@@ -5392,11 +5392,11 @@ local tbl =
 			},
 		},
 	},
-	[118] =
+	[118] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -5405,51 +5405,51 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[MCH & SAM] Force pot",
 				uuid = "1422d969-f463-a0a2-81c5-9642d3587ebd",
 				version = 2,
 			},
 			inheritedObjectUUID = "0e2f8367-fefc-238e-af7c-da5efe2e6856",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				enabled = false,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "Enum Towers",
 				uuid = "6b5d40e3-1704-d9e1-9dfb-9411c95ab9a4",
 				version = 2,
 			},
 			inheritedObjectUUID = "75ca105c-09bb-644b-bcf8-ccd398ca49dd",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				enabled = false,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "Draw Arrow to Tower",
 				uuid = "bccff1c0-03c3-d1e7-99ca-790ff14b72ec",
 				version = 2,
 			},
 			inheritedObjectUUID = "439a5ab3-aef0-37a8-a1e5-a51da003975e",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				enabled = false,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -5458,20 +5458,20 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"afdb46e4-e441-421b-9a7d-80abb6bb422b",
 									true,
@@ -5485,14 +5485,14 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"afdb46e4-e441-421b-9a7d-80abb6bb422b",
 									true,
@@ -5509,11 +5509,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Self",
 							conditionType = 13,
@@ -5534,20 +5534,20 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"b233fa8e-3ad4-e0e0-9adb-6610d0ebf852",
 									true,
@@ -5562,11 +5562,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Self",
 							conditionType = 13,
@@ -5589,11 +5589,11 @@ local tbl =
 			},
 		},
 	},
-	[119] =
+	[119] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -5602,26 +5602,26 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "TTS Bait",
 				uuid = "b2ea751c-80fa-cc18-9312-c9ab082f744a",
 				version = 2,
 			},
 			inheritedObjectUUID = "dcd51d4b-cf76-2fb6-9be0-e55d9f06c033",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				enabled = false,
 			},
 		},
 	},
-	[120] =
+	[120] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -5630,9 +5630,9 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -5641,15 +5641,15 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Holmgang",
@@ -5659,7 +5659,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 683.9,
@@ -5670,15 +5670,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							fallthrough = true,
@@ -5689,9 +5689,9 @@ local tbl =
 						},
 						inheritedIndex = 1,
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Equilibrium",
@@ -5701,7 +5701,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 683.9,
@@ -5712,15 +5712,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_NascentFlashOT",
@@ -5730,7 +5730,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 683.9,
@@ -5741,15 +5741,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Damnation",
@@ -5759,7 +5759,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 683.9,
@@ -5771,11 +5771,11 @@ local tbl =
 			},
 		},
 	},
-	[122] =
+	[122] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -5785,11 +5785,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[123] =
+	[123] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -5798,20 +5798,20 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"ff61b11a-09d4-031a-b939-d3340111abd4",
 									true,
@@ -5824,11 +5824,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							comparator = 2,
@@ -5840,14 +5840,14 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"e0c5ab52-9ff2-c78e-9fad-46bd1dd7e51f",
 									true,
@@ -5870,15 +5870,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_HoldOneJump",
@@ -5887,7 +5887,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 721.1,
@@ -5901,11 +5901,11 @@ local tbl =
 			},
 		},
 	},
-	[127] =
+	[127] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -5914,9 +5914,9 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -5925,99 +5925,104 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Event Capture",
 				uuid = "d509bc00-3c83-2ee9-963b-43e25fa499cd",
 				version = 2,
 			},
 			inheritedObjectUUID = "bd16ae3f-b6f4-5775-b1b9-49bf1e3eafd2",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Event Capture",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Role Solver",
 				uuid = "7f13fee9-53d8-65c8-9bf7-1c08d9bd4c5b",
 				version = 2,
 			},
 			inheritedObjectUUID = "6fb85a95-9d48-9616-9a9d-578f6b6962fe",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Role Solver",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Personal Guidance",
 				uuid = "5725b690-09f1-987a-9b2b-298afe877466",
 				version = 2,
 			},
 			inheritedObjectUUID = "971e735e-a32e-3b8d-a43c-43c9bea24569",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
-				actions =
+				actions = 
 				{
 				},
 				name = "[Draw] Personal Guidance",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Yellow Soak",
 				uuid = "f29c472a-87ab-3cc3-acd5-3e1efa979689",
 				version = 2,
 			},
 			inheritedObjectUUID = "5a7a169d-9c77-7d06-9bec-3da48eb05c16",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Yellow Soak",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Blue Soak",
 				uuid = "b0acf57a-62eb-0d27-b118-05051598b807",
 				version = 2,
 			},
 			inheritedObjectUUID = "9abfbf0a-40e4-d7cc-8394-4e474d9dd3bd",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Blue Soak",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 7386,
 							atomicPriority = true,
-							conditions =
+							conditions = 
 							{
-
+								
+								{
+									"0f8e872d-79e9-c84c-9be1-dfe3d85e970e",
+									true,
+								},
+								
 								{
 									"49d81cc2-8805-fda8-95ab-d346a572e03c",
 									true,
 								},
-
+								
 								{
 									"ebf5eb01-35a0-c552-8f66-2515abe8039f",
 									true,
@@ -6031,19 +6036,24 @@ local tbl =
 						},
 						inheritedIndex = 1,
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 7533,
-							conditions =
+							conditions = 
 							{
-
+								
+								{
+									"0f8e872d-79e9-c84c-9be1-dfe3d85e970e",
+									true,
+								},
+								
 								{
 									"49d81cc2-8805-fda8-95ab-d346a572e03c",
 									true,
 								},
-
+								
 								{
 									"ebf5eb01-35a0-c552-8f66-2515abe8039f",
 									true,
@@ -6056,11 +6066,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
 							filterTargetType = "ContentID",
@@ -6070,15 +6080,29 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return eventArgs.buffID == 2748 or eventArgs.buffID == 2749",
 							dequeueIfLuaFalse = true,
 							name = "C - Soul of Friendship or Devotion",
 							uuid = "49d81cc2-8805-fda8-95ab-d346a572e03c",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Event",
+							dequeueIfLuaFalse = true,
+							eventArgType = 4,
+							eventBuffKindLose = false,
+							eventBuffKindUpdate = false,
+							name = "Buff Gained",
+							uuid = "0f8e872d-79e9-c84c-9be1-dfe3d85e970e",
 							version = 3,
 						},
 					},
@@ -6094,11 +6118,11 @@ local tbl =
 			},
 		},
 	},
-	[128] =
+	[128] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -6107,9 +6131,9 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -6118,15 +6142,15 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_ShakeItOff",
@@ -6136,7 +6160,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 772.7,
@@ -6147,15 +6171,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Rampart",
@@ -6165,7 +6189,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 772.7,
@@ -6177,11 +6201,11 @@ local tbl =
 			},
 		},
 	},
-	[129] =
+	[129] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -6190,15 +6214,15 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							acrOptionType = "Hold Action",
@@ -6210,7 +6234,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 798.8,
@@ -6223,11 +6247,11 @@ local tbl =
 			},
 		},
 	},
-	[130] =
+	[130] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -6237,11 +6261,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[131] =
+	[131] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -6251,11 +6275,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[132] =
+	[132] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -6265,11 +6289,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[133] =
+	[133] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -6278,20 +6302,20 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"b2060762-2cc0-1c1a-91b0-ffe9393214de",
 									true,
@@ -6305,11 +6329,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							comparator = 2,
@@ -6322,19 +6346,19 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"c7363048-24cc-e6a6-9250-41dbbb14225c",
 									false,
 								},
-
+								
 								{
 									"f99f6f51-65e7-277c-b709-795e19a38047",
 									true,
@@ -6347,9 +6371,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							comparator = 2,
@@ -6372,25 +6396,25 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"9adf80c4-ff33-372a-a999-31b421b9e657",
 									false,
 								},
-
+								
 								{
 									"68504ac9-8f89-49eb-ae7b-7bf012772ed5",
 									true,
@@ -6403,11 +6427,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							comparator = 2,
@@ -6419,14 +6443,14 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"9c21bc6c-6ef8-6089-974c-bd79faee4137",
 									true,
@@ -6439,9 +6463,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							buffCheckType = 3,
 							buffDuration = 40,
@@ -6464,11 +6488,11 @@ local tbl =
 			},
 		},
 	},
-	[135] =
+	[135] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -6477,20 +6501,20 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 7389,
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"87fb4033-d102-4166-90c2-d83fd6a19fd4",
 									true,
@@ -6503,11 +6527,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							buffCheckType = 3,
 							buffDuration = 1.5,
@@ -6529,35 +6553,35 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"0406e8b5-418a-1c94-ae97-4f87ac1409b0",
 									true,
 								},
-
+								
 								{
 									"bd9a6733-1e4a-ec19-bdb2-560b3f8b146b",
 									true,
 								},
-
+								
 								{
 									"9b5cc340-08df-e519-9930-2583f6793efd",
 									true,
 								},
-
+								
 								{
 									"f37018cc-7a60-559b-9ccf-d4815a6485ac",
 									true,
@@ -6571,11 +6595,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
 							filterTargetType = "ContentID",
@@ -6585,9 +6609,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "local s=data.frog_war_rewind\nreturn TensorReactions_CurrentTimer>=920 or (s and s.lb==true)",
@@ -6596,9 +6620,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							buffID = 2677,
 							category = "Self",
@@ -6607,9 +6631,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							buffCheckType = 3,
 							buffDuration = 34.9,
@@ -6632,15 +6656,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "Lua",
 							actionLua = "data.frog_war_rewind={cleaves=0,lb=false}\nself.used=true",
@@ -6649,9 +6673,9 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							acrOptionType = "Hold Action",
@@ -6661,9 +6685,9 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							acrOptionType = "Hold Action",
@@ -6673,9 +6697,9 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							acrOptionType = "Hold Action",
@@ -6686,7 +6710,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 900,
@@ -6698,21 +6722,21 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "Lua",
 							actionLua = "local s=data.frog_war_rewind\nif not s then return end\nif eventArgs.spellID==3549 then s.cleaves=math.min(3,s.cleaves+1) else s.lb=true end\nself.used=true",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"6571964f-962d-19e6-80fd-c1e894658120",
 									true,
@@ -6724,11 +6748,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "local p=TensorCore.mGetPlayer()\nreturn p and eventArgs.entityID==p.id and (eventArgs.spellID==3549 or eventArgs.spellID==4240)",
@@ -6750,20 +6774,20 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 3549,
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"e8d99da8-9af4-f94c-b85b-c444386dfb9e",
 									true,
@@ -6776,11 +6800,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "local s=data.frog_war_rewind\nreturn s and s.cleaves<3 and not s.lb",
@@ -6800,20 +6824,20 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"b2f25f7a-1c3f-f1f8-b76a-063f9aa5214e",
 									true,
@@ -6826,11 +6850,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "local s=data.frog_war_rewind\nreturn s and s.cleaves>=3 and not s.lb",
@@ -6849,20 +6873,20 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 25753,
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"89c9c8cc-1a87-48e1-b63d-7a979b426cb8",
 									true,
@@ -6875,11 +6899,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "local s=data.frog_war_rewind\nreturn (s and s.lb==true) or TensorReactions_CurrentTimer>=921.1",
@@ -6899,11 +6923,11 @@ local tbl =
 			},
 		},
 	},
-	[137] =
+	[137] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -6913,22 +6937,22 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[138] =
+	[138] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"7db293b9-ff5e-3028-a730-867855b280a4",
 									true,
@@ -6941,16 +6965,16 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Self",
 							conditionType = 14,
 							dequeueIfLuaFalse = true,
-							jobIDList =
+							jobIDList = 
 							{
 								19,
 								21,
@@ -6972,11 +6996,11 @@ local tbl =
 			},
 		},
 	},
-	[140] =
+	[140] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -6985,15 +7009,15 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							actionID = 16464,
@@ -7008,7 +7032,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 920.9,
@@ -7020,17 +7044,17 @@ local tbl =
 			},
 		},
 	},
-	[142] =
+	[142] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_ShakeItOff",
@@ -7041,7 +7065,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 925.9,
@@ -7052,15 +7076,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_ShakeItOff",
@@ -7071,7 +7095,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 925.9,
@@ -7083,11 +7107,11 @@ local tbl =
 			},
 		},
 	},
-	[146] =
+	[146] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -7096,20 +7120,20 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"f89bfefc-a629-ec4c-a7d2-66cb8ecdb28c",
 									true,
@@ -7123,11 +7147,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							comparator = 2,
@@ -7140,14 +7164,14 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"777b341e-ab76-3575-a6f9-6f22020aab0d",
 									true,
@@ -7172,11 +7196,11 @@ local tbl =
 			},
 		},
 	},
-	[148] =
+	[148] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -7186,11 +7210,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[150] =
+	[150] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -7199,20 +7223,20 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 7389,
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"87fb4033-d102-4166-90c2-d83fd6a19fd4",
 									true,
@@ -7225,11 +7249,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							buffCheckType = 3,
 							buffDuration = 10,
@@ -7251,15 +7275,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 7387,
 							atomicPriority = true,
@@ -7270,7 +7294,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 996,
@@ -7281,20 +7305,20 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 7533,
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"4e516f98-dec4-3dad-a34e-95b25d410974",
 									true,
@@ -7306,11 +7330,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
 							filterTargetType = "ContentID",
@@ -7332,17 +7356,17 @@ local tbl =
 			},
 		},
 	},
-	[152] =
+	[152] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Bloodwhetting",
@@ -7352,7 +7376,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1006.1,
@@ -7364,11 +7388,11 @@ local tbl =
 			},
 		},
 	},
-	[154] =
+	[154] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -7378,11 +7402,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[155] =
+	[155] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -7391,25 +7415,25 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"eb75e812-82eb-1d6e-b9ae-515cc84e1638",
 									true,
 								},
-
+								
 								{
 									"b8809567-6f1e-8ee9-a5a8-c66fd97daa35",
 									true,
@@ -7425,11 +7449,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							buffID = 2677,
 							category = "Self",
@@ -7438,9 +7462,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							buffCheckType = 3,
 							buffDuration = 29.9,
@@ -7465,15 +7489,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 7387,
 							atomicPriority = true,
@@ -7484,7 +7508,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1027.9,
@@ -7496,11 +7520,11 @@ local tbl =
 			},
 		},
 	},
-	[156] =
+	[156] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -7510,11 +7534,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[157] =
+	[157] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -7524,11 +7548,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[160] =
+	[160] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -7537,20 +7561,20 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"f1b26fc1-46dd-ae8d-b5b3-ecce10c9a061",
 									true,
@@ -7564,11 +7588,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							comparator = 2,
@@ -7590,15 +7614,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_ShakeItOff",
@@ -7609,7 +7633,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1042.2,
@@ -7623,11 +7647,11 @@ local tbl =
 			},
 		},
 	},
-	[172] =
+	[172] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -7636,9 +7660,9 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -7647,15 +7671,15 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 7387,
 							atomicPriority = true,
@@ -7666,7 +7690,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1051.2,
@@ -7678,11 +7702,11 @@ local tbl =
 			},
 		},
 	},
-	[174] =
+	[174] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -7691,20 +7715,20 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"b32cca50-f0b6-b31e-8ef7-a901f95ef07c",
 									true,
@@ -7718,11 +7742,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "local id=eventArgs.detectionTargetID\nlocal e=id and TensorCore.mGetEntity(id)\nreturn e~=nil and e.targetable==true",
@@ -7731,9 +7755,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							comparator = 2,
@@ -7746,19 +7770,19 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"6077596e-af34-6ded-ae69-90addf6cfe1f",
 									true,
 								},
-
+								
 								{
 									"cd8586a5-da34-9357-bf8d-d2df10888b3d",
 									true,
@@ -7783,11 +7807,11 @@ local tbl =
 			},
 		},
 	},
-	[178] =
+	[178] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -7796,15 +7820,15 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Holmgang",
@@ -7814,7 +7838,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1074,
@@ -7825,15 +7849,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Equilibrium",
@@ -7843,7 +7867,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1074,
@@ -7855,11 +7879,11 @@ local tbl =
 			},
 		},
 	},
-	[180] =
+	[180] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -7868,163 +7892,163 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Setup + Roster",
 				uuid = "216d7dba-a643-32db-8aeb-0380b848b4df",
 				version = 2,
 			},
 			inheritedObjectUUID = "29278938-1a69-45b8-9946-2738079eca0e",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Setup + Roster",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Knight North Capture",
 				uuid = "21c3a706-bb9d-41a7-a5ff-0d656fa56f27",
 				version = 2,
 			},
 			inheritedObjectUUID = "2660c2c1-0627-0145-95bf-93a7d21a2195",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Knight North Capture",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Impact North Capture",
 				uuid = "66ae8c0f-bc49-7f3b-a31a-3f07eb4bf814",
 				version = 2,
 			},
 			inheritedObjectUUID = "4093725f-137e-f9a6-8a12-0837c3f21aff",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Impact North Capture",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Doom Capture",
 				uuid = "1ad2aa0b-9d4e-6817-9bef-c304fe754a06",
 				version = 2,
 			},
 			inheritedObjectUUID = "75da7914-04d2-9301-8774-d547de1f34d9",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Doom Capture",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Dive + Flare Progress",
 				uuid = "0366d3da-c11f-c997-b5fb-c454fd863e61",
 				version = 2,
 			},
 			inheritedObjectUUID = "a9ac8128-fdcd-83c6-9398-ae198710bddc",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Dive + Flare Progress",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Cleanse Puddle Capture",
 				uuid = "ae84b18e-979b-926c-a816-64c0f60d3d37",
 				version = 2,
 			},
 			inheritedObjectUUID = "0b560dba-9528-9efa-8996-11b22293ee59",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Cleanse Puddle Capture",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] PlayStation Capture",
 				uuid = "2b80b6de-e9ec-0c23-ad66-e925831874c8",
 				version = 2,
 			},
 			inheritedObjectUUID = "06b597fa-fa3b-d527-a29b-189db4d5446a",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] PlayStation Capture",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Assignment Solver",
 				uuid = "b0512618-03d4-2191-8b35-469e33101a45",
 				version = 2,
 			},
 			inheritedObjectUUID = "e40fcf03-16ef-42f9-be63-d0de9dbff003",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Assignment Solver",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Bait Circle Callout",
 				uuid = "3bd2eadb-4a4c-f5d0-b681-6fb71d2179ec",
 				version = 2,
 			},
 			inheritedObjectUUID = "12c81a3c-f40a-6f9e-8063-8fb8905101bf",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Bait Circle Callout",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Personal Guidance",
 				uuid = "13918b5d-dba6-9d7c-8524-f706eb3b127f",
 				version = 2,
 			},
 			inheritedObjectUUID = "82ac4b13-5f67-d31e-b22c-56c087e10c14",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
-				actions =
+				actions = 
 				{
 				},
 				name = "[Draw] Personal Guidance",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"e57f2a43-4494-264f-aa59-847032ea4c54",
 									true,
@@ -8038,11 +8062,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							buffCheckType = 3,
 							buffDuration = 39.9,
@@ -8067,11 +8091,11 @@ local tbl =
 			},
 		},
 	},
-	[181] =
+	[181] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -8080,15 +8104,15 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 7537,
 							gVar = "ACR_RikuWAR3_Hotbar_ShirkOT",
@@ -8100,7 +8124,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1088.2,
@@ -8111,15 +8135,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 7387,
 							atomicPriority = true,
@@ -8130,7 +8154,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1088.2,
@@ -8142,11 +8166,11 @@ local tbl =
 			},
 		},
 	},
-	[186] =
+	[186] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -8156,11 +8180,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[187] =
+	[187] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -8170,11 +8194,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[190] =
+	[190] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -8183,25 +8207,25 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 7389,
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"8cb9cfb5-1028-79c7-917d-fa6619a73357",
 									true,
 								},
-
+								
 								{
 									"2368754b-0de7-4d69-b181-de16f4aa1f8c",
 									true,
@@ -8213,11 +8237,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Event",
 							dequeueIfLuaFalse = true,
@@ -8227,9 +8251,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "local p=TensorCore.mGetPlayer()\nif not p then return false end\nfor _,id in ipairs(eventArgs.hitTargets) do if id==p.id then return true end end\nreturn false",
@@ -8251,11 +8275,11 @@ local tbl =
 			},
 		},
 	},
-	[193] =
+	[193] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -8265,11 +8289,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[194] =
+	[194] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -8278,9 +8302,9 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -8289,15 +8313,15 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							acrOptionType = "Hold Action",
@@ -8308,7 +8332,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1120.2,
@@ -8321,11 +8345,11 @@ local tbl =
 			},
 		},
 	},
-	[196] =
+	[196] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -8334,25 +8358,25 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"ab49c4ab-5901-4e13-a16e-ee1607b99088",
 									true,
 								},
-
+								
 								{
 									"4a056843-90f1-7add-be38-d544533821e2",
 									true,
@@ -8366,11 +8390,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "local id=eventArgs.detectionTargetID\nlocal e=id and TensorCore.mGetEntity(id)\nreturn e~=nil and e.targetable==true",
@@ -8379,9 +8403,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							comparator = 2,
@@ -8394,19 +8418,19 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"176aadcf-8e59-cb94-8351-7caa8c219101",
 									true,
 								},
-
+								
 								{
 									"6846a09c-036b-5680-af76-35a795e184c0",
 									true,
@@ -8419,9 +8443,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Event",
 							dequeueIfLuaFalse = true,
@@ -8445,25 +8469,25 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"5f33dfc9-a982-1dd9-be68-2b91f188b315",
 									true,
 								},
-
+								
 								{
 									"7aa21bf3-a786-821d-ab08-d8dc839550db",
 									true,
@@ -8477,11 +8501,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							comparator = 2,
@@ -8494,9 +8518,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "local t=TensorReactions_CurrentTimer\nlocal s=data.frog_doth_meteor_clear\nif not s or t<s.lastTime-2 then\n s={seen={},count=0,lastTime=t,cleared=false}\n data.frog_doth_meteor_clear=s\nend\ns.lastTime=t\nif s.cleared then return true end\nlocal meteors=TensorCore.getEntityGroupList(\"ContentID\",{contentid=4386})\nif not meteors then return false end\nlocal living=0\nfor _,meteor in pairs(meteors) do\n living=living+1\n if not s.seen[meteor.id] then s.seen[meteor.id]=true; s.count=s.count+1 end\nend\n\nif s.count>=8 and living==0 then s.cleared=true end\nreturn s.cleared",
@@ -8517,25 +8541,25 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"c328cd34-c980-3657-aa45-56877a7d2e3e",
 									true,
 								},
-
+								
 								{
 									"f11112b4-9c77-f723-bd6d-cd00bc4ca847",
 									true,
@@ -8549,11 +8573,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Event",
 							dequeueIfLuaFalse = true,
@@ -8564,9 +8588,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							actionCDValue = 1,
 							actionID = 7388,
@@ -8593,17 +8617,17 @@ local tbl =
 			},
 		},
 	},
-	[197] =
+	[197] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Hotbar_ProvokeMouse",
@@ -8616,21 +8640,21 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"65aef9d8-b1eb-432d-bce2-f7598e6dbd46",
 									true,
 								},
-
+								
 								{
 									"4755364a-ba7c-3510-8967-21c24a9347da",
 									true,
@@ -8644,9 +8668,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							conditionType = 7,
@@ -8657,9 +8681,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							conditionType = 7,
@@ -8680,17 +8704,17 @@ local tbl =
 			},
 		},
 	},
-	[198] =
+	[198] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Bloodwhetting",
@@ -8700,21 +8724,21 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"65aef9d8-b1eb-432d-bce2-f7598e6dbd46",
 									true,
 								},
-
+								
 								{
 									"4755364a-ba7c-3510-8967-21c24a9347da",
 									true,
@@ -8728,9 +8752,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							conditionType = 7,
@@ -8741,9 +8765,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							conditionType = 7,
@@ -8764,11 +8788,11 @@ local tbl =
 			},
 		},
 	},
-	[200] =
+	[200] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -8777,20 +8801,20 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"f62f94ce-b393-e1a2-9533-49caedd46313",
 									true,
@@ -8803,21 +8827,21 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"65aef9d8-b1eb-432d-bce2-f7598e6dbd46",
 									true,
 								},
-
+								
 								{
 									"4755364a-ba7c-3510-8967-21c24a9347da",
 									true,
@@ -8831,9 +8855,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							conditionType = 7,
@@ -8844,9 +8868,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							conditionType = 7,
@@ -8866,15 +8890,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Hotbar_Provoke",
@@ -8884,7 +8908,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1164.9,
@@ -8895,11 +8919,11 @@ local tbl =
 			},
 		},
 	},
-	[201] =
+	[201] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -8909,11 +8933,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[203] =
+	[203] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -8922,9 +8946,9 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -8933,25 +8957,25 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 7533,
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"8b5cede6-6ea2-d414-bdfe-ebe4abb88f71",
 									true,
 								},
-
+								
 								{
 									"71d23192-e1f9-76e6-9e7c-8e1b4836d9a8",
 									true,
@@ -8964,11 +8988,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 7533,
 							category = "Self",
@@ -8979,9 +9003,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
 							filterTargetType = "ContentID",
@@ -9001,9 +9025,9 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog",
@@ -9012,11 +9036,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[205] =
+	[205] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -9025,9 +9049,9 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -9037,11 +9061,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[206] =
+	[206] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -9050,20 +9074,20 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"a781eab1-a8d0-e2d2-98fa-4022c8fe6303",
 									true,
@@ -9076,19 +9100,19 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"dea27908-b112-572b-b0dc-17cc988ef87a",
 									true,
 								},
-
+								
 								{
 									"0e26e757-dcfe-6570-bb60-41abe16b70ac",
 									true,
@@ -9105,22 +9129,22 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
 							conditionLua = "local s=data.frog_war_wb1\nreturn s~=nil and s.nidhoggSpell~=nil and s.hraesvelgrSpell~=nil",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"0bba7bae-00a8-fdff-b501-1b7a76cf2874",
 									true,
 								},
-
+								
 								{
 									"cf954640-669a-21fb-9d8d-ab818eb7dfda",
 									true,
@@ -9133,20 +9157,20 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
 							conditionLua = "local s=data.frog_war_wb1\nreturn s~=nil and s.hraesvelgrSpell==27957",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"9bad9c94-e584-ad08-874e-ce57a52f0229",
 									true,
 								},
-
+								
 								{
 									"f9ff6165-f99a-9a5a-a6b9-9f22154551b2",
 									true,
@@ -9159,9 +9183,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Self",
 							conditionType = 9,
@@ -9171,9 +9195,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Self",
 							conditionType = 9,
@@ -9183,9 +9207,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							channelCheckSpellID = 27957,
@@ -9196,19 +9220,19 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"7e055d49-cf6b-ea43-9ce4-ca9e3ff1acfa",
 									true,
 								},
-
+								
 								{
 									"ffb9bd9b-c0f1-bc66-8452-b9c8ec4659c3",
 									true,
@@ -9221,9 +9245,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							channelCheckSpellID = 27956,
@@ -9234,19 +9258,19 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"7e055d49-cf6b-ea43-9ce4-ca9e3ff1acfa",
 									true,
 								},
-
+								
 								{
 									"9d73ee13-3796-23f8-ab13-4a70f172b73a",
 									true,
@@ -9259,9 +9283,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							channelCheckSpellID = 27955,
@@ -9272,19 +9296,19 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"0fb1bfcb-2eb6-c868-8986-b4a6d7536d42",
 									true,
 								},
-
+								
 								{
 									"87bc0b05-353e-d7ae-93c6-745b67d38ce7",
 									true,
@@ -9297,9 +9321,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							channelCheckSpellID = 27954,
@@ -9310,19 +9334,19 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"0fb1bfcb-2eb6-c868-8986-b4a6d7536d42",
 									true,
 								},
-
+								
 								{
 									"c9f5b43b-5fcc-8aa0-b989-365b27b26a44",
 									true,
@@ -9335,9 +9359,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							conditionType = 7,
@@ -9348,9 +9372,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							conditionType = 7,
@@ -9361,9 +9385,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							conditionType = 7,
@@ -9374,9 +9398,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							conditionType = 7,
@@ -9387,29 +9411,29 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"d53d047a-4474-a8a2-ac3e-caaf6b4cb163",
 									true,
 								},
-
+								
 								{
 									"c8c8c2d5-3bd2-4573-bfa4-d7357c10a9f2",
 									true,
 								},
-
+								
 								{
 									"221399a1-eec7-f795-a62f-c6e6bd637850",
 									true,
 								},
-
+								
 								{
 									"c83f8395-e2b6-d18d-98f7-2756bb886cad",
 									true,
@@ -9422,9 +9446,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							conditionType = 10,
@@ -9434,19 +9458,19 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"babf4605-0f2a-d1c1-88d8-539958763a2e",
 									false,
 								},
-
+								
 								{
 									"f3f92ab9-f622-a235-9701-981fc5d0f992",
 									true,
@@ -9469,20 +9493,20 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"f62f94ce-b393-e1a2-9533-49caedd46313",
 									true,
@@ -9495,16 +9519,16 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"65aef9d8-b1eb-432d-bce2-f7598e6dbd46",
 									true,
@@ -9517,9 +9541,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							conditionType = 7,
@@ -9540,11 +9564,11 @@ local tbl =
 			},
 		},
 	},
-	[207] =
+	[207] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -9553,9 +9577,9 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -9564,68 +9588,68 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Vow Assignment",
 				uuid = "324ad634-d631-b43f-9ea2-1069bea761b8",
 				version = 2,
 			},
 			inheritedObjectUUID = "75468594-1190-acdd-97da-b53332268b43",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Vow Assignment",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Vow Transfer",
 				uuid = "6a72153f-5e00-5d5a-82c3-d4cd66e14f5c",
 				version = 2,
 			},
 			inheritedObjectUUID = "1de71efc-297c-9413-a1b9-afb354dec20c",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Vow Transfer",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Vow Guidance",
 				uuid = "57e4adfa-71ce-74fa-907f-a81112c37697",
 				version = 2,
 			},
 			inheritedObjectUUID = "27e0136f-a29f-afa4-91b8-0f9689614736",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Vow Guidance",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Callout] Vow Callout",
 				uuid = "60a4855f-bb4b-9cff-ae5c-5ec1eb859a54",
 				version = 2,
 			},
 			inheritedObjectUUID = "209b208f-2719-b2a3-a9fa-e260d1405aed",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Callout] Vow Callout",
 			},
 		},
 	},
-	[208] =
+	[208] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -9634,23 +9658,23 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "Target hraes",
 				uuid = "80658efe-833c-68fd-8ddd-871c2f9ea03a",
 				version = 2,
 			},
 			inheritedObjectUUID = "7fab58f7-f2d1-a146-98a5-ecb80d086ba2",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				timerOffset = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -9659,34 +9683,34 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Callout] HP Callout",
 				uuid = "409cf895-58b0-a3f0-96d4-52d24c8e4f69",
 				version = 2,
 			},
 			inheritedObjectUUID = "f40cd0cd-fe88-0832-8d60-06d3e2339b6c",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Callout] HP Callout",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"6a831fc7-cbd8-783c-92c3-d5b71baf03d8",
 									true,
@@ -9699,11 +9723,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "data.frog_p6_reprisal = data.frog_p6_reprisal or {\n    nidhogg = {contentid = 3458},\n    hraesvelgr = {contentid = 4954}\n}\nlocal s = data.frog_p6_reprisal\nlocal p = TensorCore.mGetPlayer()\nlocal n = TensorCore.getEntityByGroup(\"ContentID\", s.nidhogg)\nlocal h = TensorCore.getEntityByGroup(\"ContentID\", s.hraesvelgr)\nif not p or not n or not h or not n.hitradius or not h.hitradius then return false end\nlocal nx, nz = p.pos.x - n.pos.x, p.pos.z - n.pos.z\nlocal hx, hz = p.pos.x - h.pos.x, p.pos.z - h.pos.z\nreturn nx * nx + nz * nz <= (4.5 + n.hitradius)^2\n   and hx * hx + hz * hz <= (4.5 + h.hitradius)^2",
@@ -9724,11 +9748,11 @@ local tbl =
 			},
 		},
 	},
-	[209] =
+	[209] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -9738,11 +9762,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[211] =
+	[211] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -9751,9 +9775,9 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -9762,15 +9786,15 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Rampart",
@@ -9780,7 +9804,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1268.7,
@@ -9793,15 +9817,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Bloodwhetting",
@@ -9811,7 +9835,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1268.7,
@@ -9824,15 +9848,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Equilibrium",
@@ -9842,7 +9866,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1268.7,
@@ -9856,11 +9880,11 @@ local tbl =
 			},
 		},
 	},
-	[212] =
+	[212] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -9870,11 +9894,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[213] =
+	[213] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -9883,23 +9907,23 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "Target nidhog",
 				uuid = "e5792e2a-20d4-8a6d-9d8f-92eb5c8d089d",
 				version = 2,
 			},
 			inheritedObjectUUID = "ddbdd4be-660e-bd05-9a20-0a5c0d514451",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				timerOffset = 0,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -9908,68 +9932,68 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Start Setup",
 				uuid = "26b9daf6-2126-a9ab-b950-c4457c8ff2e3",
 				version = 2,
 			},
 			inheritedObjectUUID = "20858df7-dd6b-d8fb-9d50-cd29fabab34e",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Start Setup",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Orb Order + Start",
 				uuid = "e25dfb7f-fb1b-8ea0-ae60-093833d671c7",
 				version = 2,
 			},
 			inheritedObjectUUID = "a174b377-08ab-7323-995a-a1d31955d057",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Orb Order + Start",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Dive + Stack Countdown",
 				uuid = "7de6c271-f696-3bd9-b065-6e2b160c4e3c",
 				version = 2,
 			},
 			inheritedObjectUUID = "9162dbb8-ebbd-ce21-a38c-b8bf30031945",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Dive + Stack Countdown",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Dragon Arrival",
 				uuid = "a8a975d3-2dbb-33dd-b3e9-82041a7776db",
 				version = 2,
 			},
 			inheritedObjectUUID = "f5e84434-d959-37d6-9c9f-d2ca171bc691",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Dragon Arrival",
 			},
 		},
 	},
-	[214] =
+	[214] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -9978,15 +10002,15 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_ShakeItOff",
@@ -9996,11 +10020,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							comparator = 2,
@@ -10024,15 +10048,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "Lua",
 							actionLua = "local v=data.frog_vow_v1\nif not v or not v.ready or not v.holder then return end\ndata.frog_wroth_rend_hold={active=true,holder=v.holder}\nTensorCore.API.TensorACR.holdActionUntil(25753,Now()+25000,1)\nTensorCore.API.TensorACR.holdActionUntil(7386,Now()+25000,3)\nself.used=true",
@@ -10041,14 +10065,14 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"0f59cc55-7e30-c9b1-89cf-d1e2a6b74085",
 									true,
@@ -10061,11 +10085,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return TensorReactions_CurrentTimer>=1292.5",
@@ -10085,26 +10109,31 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "Lua",
 							actionLua = "local h=data.frog_wroth_rend_hold\nif h and h.active then\n    TensorCore.API.TensorACR.holdActionUntil(25753,Now(),1)\n    TensorCore.API.TensorACR.holdActionUntil(7386,Now(),3)\n    h.active=false\nend\nself.used=true",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"b83aea3f-95eb-06c8-8cfa-3e424894692b",
 									true,
 								},
-
+								
+								{
+									"715100c4-6ea4-8c29-bc50-0d45d6d9b31a",
+									true,
+								},
+								
 								{
 									"02fb6c2c-b692-7702-a181-fe16c3e1ee77",
 									true,
@@ -10116,11 +10145,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Event",
 							dequeueIfLuaFalse = true,
@@ -10131,14 +10160,28 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "local h=data.frog_wroth_rend_hold\nlocal v=data.frog_vow_v1\nif not h or not h.active or not v or not v.slots or eventArgs.entityID==h.holder then return false end\nfor _,id in pairs(v.slots) do\n    if id==eventArgs.entityID then return true end\nend\nreturn false",
 							name = "Next Vow recipient",
 							uuid = "02fb6c2c-b692-7702-a181-fe16c3e1ee77",
+							version = 3,
+						},
+					},
+					
+					{
+						data = 
+						{
+							category = "Event",
+							dequeueIfLuaFalse = true,
+							eventArgType = 4,
+							eventBuffKindLose = false,
+							eventBuffKindUpdate = false,
+							name = "Buff Gained",
+							uuid = "715100c4-6ea4-8c29-bc50-0d45d6d9b31a",
 							version = 3,
 						},
 					},
@@ -10155,15 +10198,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "Lua",
 							actionLua = "local old=eventArgs.oldData\nlocal h=old and old.frog_wroth_rend_hold\nif h and h.active then\n    TensorCore.API.TensorACR.holdActionUntil(25753,Now(),1)\n    TensorCore.API.TensorACR.holdActionUntil(7386,Now(),3)\n    h.active=false\nend\nself.used=true",
@@ -10173,7 +10216,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				eventType = 9,
@@ -10189,11 +10232,11 @@ local tbl =
 			},
 		},
 	},
-	[215] =
+	[215] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -10203,11 +10246,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[216] =
+	[216] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -10217,11 +10260,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[218] =
+	[218] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -10231,11 +10274,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[219] =
+	[219] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -10245,11 +10288,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[220] =
+	[220] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -10259,11 +10302,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[222] =
+	[222] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -10273,11 +10316,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[223] =
+	[223] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -10286,9 +10329,9 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -10297,34 +10340,34 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Callout] HP Callout",
 				uuid = "652c38a9-9c7b-a8ec-a1f4-ebb40da39768",
 				version = 2,
 			},
 			inheritedObjectUUID = "a5c4a381-5733-b0c7-b3d4-5c82148a4550",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Callout] HP Callout",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"82f7ad45-4002-1619-89de-27379201bab7",
 									true,
@@ -10337,11 +10380,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "data.frog_p6_reprisal = data.frog_p6_reprisal or {\n    nidhogg = {contentid = 3458},\n    hraesvelgr = {contentid = 4954}\n}\nlocal s = data.frog_p6_reprisal\nlocal p = TensorCore.mGetPlayer()\nlocal n = TensorCore.getEntityByGroup(\"ContentID\", s.nidhogg)\nlocal h = TensorCore.getEntityByGroup(\"ContentID\", s.hraesvelgr)\nif not p or not n or not h or not n.hitradius or not h.hitradius then return false end\nlocal nx, nz = p.pos.x - n.pos.x, p.pos.z - n.pos.z\nlocal hx, hz = p.pos.x - h.pos.x, p.pos.z - h.pos.z\nreturn nx * nx + nz * nz <= (4.5 + n.hitradius)^2\n   and hx * hx + hz * hz <= (4.5 + h.hitradius)^2",
@@ -10362,11 +10405,11 @@ local tbl =
 			},
 		},
 	},
-	[229] =
+	[229] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -10375,15 +10418,15 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_ThrillOfBattle",
@@ -10393,7 +10436,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1337,
@@ -10406,15 +10449,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Bloodwhetting",
@@ -10424,7 +10467,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1337,
@@ -10438,11 +10481,11 @@ local tbl =
 			},
 		},
 	},
-	[230] =
+	[230] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -10452,11 +10495,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[232] =
+	[232] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -10465,9 +10508,9 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -10476,54 +10519,54 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "Disable CD",
 				uuid = "5d87c71a-1592-020a-9d0a-9085ea68d431",
 				version = 2,
 			},
 			inheritedObjectUUID = "ce60a460-6d94-6428-893f-e4b687f8448d",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				enabled = false,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "Disable 15s",
 				uuid = "88b1398a-563f-d098-9add-97a396632e77",
 				version = 2,
 			},
 			inheritedObjectUUID = "e115c696-2892-3fd2-9530-02a92a54490d",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				enabled = false,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "Disable 20s",
 				uuid = "4fa698c5-1990-aed0-85a9-9b32933e3db0",
 				version = 2,
 			},
 			inheritedObjectUUID = "43be994b-fbc6-13da-b1a0-6b853115a63e",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				enabled = false,
 			},
 		},
 	},
-	[233] =
+	[233] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -10532,9 +10575,9 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -10543,43 +10586,43 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Fixed Spots",
 				uuid = "40e77a31-59b0-e0c1-86c5-388056aa547b",
 				version = 2,
 			},
 			inheritedObjectUUID = "df791e7b-33bc-51ba-a11d-855883a34444",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Fixed Spots",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Opti] Pyretic Hold",
 				uuid = "fa2899f9-150f-7dd7-988e-923c425ae7a3",
 				version = 2,
 			},
 			inheritedObjectUUID = "bdd90e87-11a0-0dab-ae66-0d6e513e0267",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Opti] Pyretic Hold",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Rampart",
@@ -10589,7 +10632,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1356.5,
@@ -10602,15 +10645,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Damnation",
@@ -10620,7 +10663,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1356.5,
@@ -10633,15 +10676,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Equilibrium",
@@ -10651,7 +10694,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1356.5,
@@ -10665,11 +10708,11 @@ local tbl =
 			},
 		},
 	},
-	[234] =
+	[234] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -10678,9 +10721,9 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -10689,57 +10732,57 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Capture",
 				uuid = "ea2f05a9-42d0-8ddb-a478-96988c570917",
 				version = 2,
 			},
 			inheritedObjectUUID = "87df69e5-6e9b-1f30-9ade-fdd37deb1974",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Capture",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Guidance",
 				uuid = "5a352f4a-0852-9da3-be72-f0e60a25aa10",
 				version = 2,
 			},
 			inheritedObjectUUID = "5abcd529-7fc3-8f73-9f06-1fbb25c713ca",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Guidance",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Opti] Hit Tracking",
 				uuid = "0e12ee88-06eb-cfec-a8ec-1b4fd2e7b771",
 				version = 2,
 			},
 			inheritedObjectUUID = "5064c709-5e23-26d6-b0eb-eb0fe95e9753",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Opti] Hit Tracking",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Holmgang",
@@ -10749,7 +10792,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1369,
@@ -10762,15 +10805,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_NascentFlashMouse",
@@ -10782,7 +10825,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1369,
@@ -10796,11 +10839,11 @@ local tbl =
 			},
 		},
 	},
-	[235] =
+	[235] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -10810,11 +10853,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[236] =
+	[236] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -10824,11 +10867,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[237] =
+	[237] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -10838,11 +10881,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[239] =
+	[239] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -10852,11 +10895,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[242] =
+	[242] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -10865,20 +10908,20 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"692c3fed-a6d9-aff2-9e7a-0f1c0b1ca621",
 									true,
@@ -10891,11 +10934,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							buffCheckType = 2,
 							buffID = 2951,
@@ -10917,11 +10960,11 @@ local tbl =
 			},
 		},
 	},
-	[243] =
+	[243] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "Frog\\Ultimates\\DSR\\Draws",
@@ -10930,96 +10973,96 @@ local tbl =
 			inheritanceRoot = "Frog\\Ultimates\\DSR\\Draws",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Fire Ice Telegraph",
 				uuid = "d797dd81-f639-f808-9c9d-e99018664efc",
 				version = 2,
 			},
 			inheritedObjectUUID = "588a5d0c-7ffb-684c-928e-7318d0f5a1b4",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Fire Ice Telegraph",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Fire Ice Resolution",
 				uuid = "96fa6d95-2f79-a803-bede-037263dee1bd",
 				version = 2,
 			},
 			inheritedObjectUUID = "58eaf718-4d20-ba31-ab09-331d56058692",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Fire Ice Resolution",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Role Setup",
 				uuid = "ad967db0-8749-6d19-9c69-9a355a30a178",
 				version = 2,
 			},
 			inheritedObjectUUID = "d404a5bc-972e-dc82-b369-707d02a2f410",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Role Setup",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Tower + Flare Capture",
 				uuid = "27ee3c68-e62b-f435-b7d6-d6d28b39bc64",
 				version = 2,
 			},
 			inheritedObjectUUID = "d9da5c3b-3609-9d19-802a-f96e73cb9c29",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Tower + Flare Capture",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Mechanic Progress",
 				uuid = "d96aad35-833c-e471-b9bc-8b1970510e75",
 				version = 2,
 			},
 			inheritedObjectUUID = "5a3885b5-14f8-562c-b113-f1d5e3fababb",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				name = "[Draw] Mechanic Progress",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "[Draw] Personal Guidance",
 				uuid = "3462c5d8-5aed-5097-a415-f62b380d7a6e",
 				version = 2,
 			},
 			inheritedObjectUUID = "36b39445-1b58-5601-9cf0-58dc33461b9e",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
-				actions =
+				actions = 
 				{
 				},
 				name = "[Draw] Personal Guidance",
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -11028,30 +11071,30 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"6af3157d-bc61-48be-968d-ec1ae6e6c00b",
 									true,
 								},
-
+								
 								{
 									"60097937-87a6-26a1-b948-5991c182f7a8",
 									true,
 								},
-
+								
 								{
 									"2a1de351-3a3d-44c0-a847-bebb435d3235",
 									false,
@@ -11063,24 +11106,24 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 7533,
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"6af3157d-bc61-48be-968d-ec1ae6e6c00b",
 									true,
 								},
-
+								
 								{
 									"60097937-87a6-26a1-b948-5991c182f7a8",
 									true,
 								},
-
+								
 								{
 									"2a1de351-3a3d-44c0-a847-bebb435d3235",
 									true,
@@ -11096,11 +11139,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Self",
 							conditionType = 13,
@@ -11110,9 +11153,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							buffID = 91,
 							category = "Self",
@@ -11121,9 +11164,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "local id=eventArgs.detectionTargetID\nlocal e=id and TensorCore.mGetEntity(id)\nreturn e~=nil and e.targetable==true",
@@ -11132,14 +11175,14 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"8a144a3a-a7ec-3891-a2d9-1281b602cb47",
 									true,
@@ -11164,11 +11207,11 @@ local tbl =
 			},
 		},
 	},
-	[244] =
+	[244] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -11178,11 +11221,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[245] =
+	[245] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -11191,26 +11234,26 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "Draw in/out",
 				uuid = "fbe9d23a-bb45-e6b3-9b61-ec67cb27625f",
 				version = 2,
 			},
 			inheritedObjectUUID = "bc868fc3-8cd5-9124-b1ac-7650a8650e48",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				enabled = false,
 			},
 		},
 	},
-	[248] =
+	[248] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -11219,15 +11262,15 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Rampart",
@@ -11237,7 +11280,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1573.9,
@@ -11250,15 +11293,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Bloodwhetting",
@@ -11268,7 +11311,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1573.9,
@@ -11281,15 +11324,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Reprisal",
@@ -11299,7 +11342,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1573.9,
@@ -11312,30 +11355,30 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"a0baaa84-b111-da9d-a8f8-57d31bca2218",
 									false,
 								},
-
+								
 								{
 									"d218e620-7816-89e9-bc2c-5a62d5d57719",
 									true,
 								},
-
+								
 								{
 									"da4d80e3-2048-8891-a1bc-1bcb28b59105",
 									true,
@@ -11349,29 +11392,29 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"a0baaa84-b111-da9d-a8f8-57d31bca2218",
 									false,
 								},
-
+								
 								{
 									"d218e620-7816-89e9-bc2c-5a62d5d57719",
 									true,
 								},
-
+								
 								{
 									"da4d80e3-2048-8891-a1bc-1bcb28b59105",
 									true,
 								},
-
+								
 								{
 									"ea534df9-2f43-e09a-a355-12efc94b960e",
 									true,
@@ -11384,11 +11427,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Self",
 							conditionType = 13,
@@ -11398,9 +11441,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							buffID = 91,
 							category = "Self",
@@ -11409,9 +11452,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "local id=eventArgs.detectionTargetID\nlocal e=id and TensorCore.mGetEntity(id)\nreturn e~=nil and e.targetable==true",
@@ -11420,19 +11463,19 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"cfd8c7f7-d747-03f7-8402-9e915d0a9aac",
 									true,
 								},
-
+								
 								{
 									"49a2927a-b2dd-18c4-8976-177ba49a822e",
 									true,
@@ -11445,9 +11488,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							channelCheckSpellID = 28051,
@@ -11458,9 +11501,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return data.frog_war_p7_reverse==true",
@@ -11481,35 +11524,35 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"b25fca17-255c-8b29-96a1-964abc1be3e2",
 									true,
 								},
-
+								
 								{
 									"0f17cd76-dcaa-8fa9-88d6-60ee73fcc090",
 									true,
 								},
-
+								
 								{
 									"0c0436d0-4fe0-f2d9-9010-bda878356c0d",
 									true,
 								},
-
+								
 								{
 									"b662ff7b-fda1-4cc8-a3ad-780fa3c05f2f",
 									false,
@@ -11521,29 +11564,29 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 7533,
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"b25fca17-255c-8b29-96a1-964abc1be3e2",
 									true,
 								},
-
+								
 								{
 									"0f17cd76-dcaa-8fa9-88d6-60ee73fcc090",
 									true,
 								},
-
+								
 								{
 									"0c0436d0-4fe0-f2d9-9010-bda878356c0d",
 									true,
 								},
-
+								
 								{
 									"b662ff7b-fda1-4cc8-a3ad-780fa3c05f2f",
 									true,
@@ -11555,11 +11598,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Self",
 							conditionType = 13,
@@ -11569,9 +11612,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							buffID = 91,
 							category = "Self",
@@ -11580,9 +11623,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "local id=eventArgs.detectionTargetID\nlocal e=id and TensorCore.mGetEntity(id)\nreturn e~=nil and e.targetable==true",
@@ -11591,19 +11634,19 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"70c692ea-215c-ce90-8dd4-f6152f8bd95a",
 									true,
 								},
-
+								
 								{
 									"d9fcf09c-48ec-dbf6-8f30-333aec8fd3c6",
 									true,
@@ -11616,9 +11659,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							channelCheckSpellID = 28051,
@@ -11629,9 +11672,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return data.frog_war_p7_reverse==true",
@@ -11653,11 +11696,11 @@ local tbl =
 			},
 		},
 	},
-	[249] =
+	[249] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -11666,26 +11709,26 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "Draw in/out",
 				uuid = "aa3c2abd-ecb1-f243-8726-f4b43d274937",
 				version = 2,
 			},
 			inheritedObjectUUID = "c76fbf91-8660-aa79-9a38-b6e637b0e581",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				enabled = false,
 			},
 		},
 	},
-	[251] =
+	[251] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -11695,37 +11738,37 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[252] =
+	[252] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"57965c76-0205-a160-8e3a-403dba84095e",
 									false,
 								},
-
+								
 								{
 									"5e22499b-07c7-a673-a083-ec8c47b4d359",
 									true,
 								},
-
+								
 								{
 									"05ebf4c2-8ee8-ae6e-8158-a1336fafdf3c",
 									true,
 								},
-
+								
 								{
 									"f040f896-a14d-15f6-a3f4-f9e2a94c0a72",
 									false,
@@ -11737,29 +11780,29 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"57965c76-0205-a160-8e3a-403dba84095e",
 									false,
 								},
-
+								
 								{
 									"5e22499b-07c7-a673-a083-ec8c47b4d359",
 									true,
 								},
-
+								
 								{
 									"05ebf4c2-8ee8-ae6e-8158-a1336fafdf3c",
 									true,
 								},
-
+								
 								{
 									"f040f896-a14d-15f6-a3f4-f9e2a94c0a72",
 									true,
@@ -11774,11 +11817,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Self",
 							conditionType = 13,
@@ -11788,9 +11831,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							buffID = 91,
 							category = "Self",
@@ -11799,9 +11842,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "local id=eventArgs.detectionTargetID\nlocal e=id and TensorCore.mGetEntity(id)\nreturn e~=nil and e.targetable==true",
@@ -11810,19 +11853,19 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"ef5ea997-ba23-cd99-bbd3-c4fe44d3fc66",
 									true,
 								},
-
+								
 								{
 									"ed7b7207-25d5-83d2-ad90-8af25c20ee15",
 									true,
@@ -11835,9 +11878,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							channelCheckSpellID = 28057,
@@ -11848,9 +11891,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return data.frog_war_p7_reverse==true",
@@ -11871,35 +11914,35 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"50bc136f-5cf1-5e94-b2c0-5de8d6054810",
 									true,
 								},
-
+								
 								{
 									"97df4e5b-690c-95c9-835b-b87a9cebf057",
 									true,
 								},
-
+								
 								{
 									"c74bb5c5-6678-d006-ab57-d6630b333361",
 									true,
 								},
-
+								
 								{
 									"faa19e12-0e8d-9682-a8af-9dca5aa55248",
 									true,
@@ -11912,11 +11955,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Self",
 							conditionType = 13,
@@ -11926,9 +11969,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							buffID = 91,
 							category = "Self",
@@ -11937,9 +11980,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "local id=eventArgs.detectionTargetID\nlocal e=id and TensorCore.mGetEntity(id)\nreturn e~=nil and e.targetable==true",
@@ -11948,19 +11991,19 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"368486b1-143a-b44e-824f-bff46a36a11e",
 									true,
 								},
-
+								
 								{
 									"7c69dd27-0ad1-1d96-ae78-939b83b6121b",
 									true,
@@ -11973,9 +12016,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							channelCheckSpellID = 28057,
@@ -11986,9 +12029,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return data.frog_war_p7_reverse==true",
@@ -12010,11 +12053,11 @@ local tbl =
 			},
 		},
 	},
-	[253] =
+	[253] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -12023,26 +12066,26 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "Draw in/out",
 				uuid = "1ed6f093-2c6f-8167-8d1e-3f66962269cc",
 				version = 2,
 			},
 			inheritedObjectUUID = "07467977-ea9b-4621-86d5-00442779c12b",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				enabled = false,
 			},
 		},
 	},
-	[254] =
+	[254] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -12052,37 +12095,37 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[256] =
+	[256] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"c342e28b-c567-3b6a-ad70-aa81708e0298",
 									false,
 								},
-
+								
 								{
 									"c887d08c-727c-3d75-946e-3d2c3c9436cb",
 									true,
 								},
-
+								
 								{
 									"16dc0d3a-1c5b-f54a-9585-2bb068ac229a",
 									true,
 								},
-
+								
 								{
 									"7a9feba2-94b9-1a25-9c50-316d9b23be37",
 									true,
@@ -12095,11 +12138,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Self",
 							conditionType = 13,
@@ -12109,9 +12152,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							buffID = 91,
 							category = "Self",
@@ -12120,9 +12163,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "local id=eventArgs.detectionTargetID\nlocal e=id and TensorCore.mGetEntity(id)\nreturn e~=nil and e.targetable==true",
@@ -12131,14 +12174,14 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"328c8ccf-1d6c-9052-bcd2-63ad4114ffa5",
 									true,
@@ -12151,9 +12194,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return data.frog_war_p7_reverse==true",
@@ -12174,35 +12217,35 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"86e9f09a-cf8e-0841-8f24-bfd8924ce43b",
 									true,
 								},
-
+								
 								{
 									"cc14d2cd-2d4a-c163-bc07-037fa0bc108d",
 									true,
 								},
-
+								
 								{
 									"6bb6f843-7705-96c6-9e57-bb29971494e6",
 									true,
 								},
-
+								
 								{
 									"6feb1822-31f6-753f-ab87-290283a00e1d",
 									false,
@@ -12215,11 +12258,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Self",
 							conditionType = 13,
@@ -12229,9 +12272,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							buffID = 91,
 							category = "Self",
@@ -12240,9 +12283,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "local id=eventArgs.detectionTargetID\nlocal e=id and TensorCore.mGetEntity(id)\nreturn e~=nil and e.targetable==true",
@@ -12251,14 +12294,14 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"3f9a161b-cb35-f329-a83e-811ed13eda5b",
 									true,
@@ -12271,9 +12314,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return data.frog_war_p7_reverse==true",
@@ -12295,11 +12338,11 @@ local tbl =
 			},
 		},
 	},
-	[257] =
+	[257] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -12309,11 +12352,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[258] =
+	[258] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -12322,26 +12365,26 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "Draw in/out",
 				uuid = "be8608e6-c4bb-8c68-bf34-d81d0d3a94a4",
 				version = 2,
 			},
 			inheritedObjectUUID = "d65ea3cc-f581-6161-9450-8f5c7f8f6e89",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				enabled = false,
 			},
 		},
 	},
-	[260] =
+	[260] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -12351,11 +12394,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[261] =
+	[261] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -12364,15 +12407,15 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Damnation",
@@ -12382,7 +12425,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1652.9,
@@ -12395,15 +12438,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_ThrillOfBattle",
@@ -12413,7 +12456,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1652.9,
@@ -12426,15 +12469,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Rampart",
@@ -12444,7 +12487,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1652.9,
@@ -12457,15 +12500,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Bloodwhetting",
@@ -12475,7 +12518,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1652.9,
@@ -12488,15 +12531,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Reprisal",
@@ -12506,7 +12549,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1652.9,
@@ -12519,35 +12562,35 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"be80bbec-2701-55c4-8951-92ed175c2f3b",
 									false,
 								},
-
+								
 								{
 									"cbc2d359-833a-05f2-a3ec-9ca801500e83",
 									true,
 								},
-
+								
 								{
 									"9213641f-52e4-42e4-a25a-5c61b8dd239c",
 									true,
 								},
-
+								
 								{
 									"c1b656fc-7890-efb6-abe7-b33c21f8f743",
 									false,
@@ -12559,29 +12602,29 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"be80bbec-2701-55c4-8951-92ed175c2f3b",
 									false,
 								},
-
+								
 								{
 									"cbc2d359-833a-05f2-a3ec-9ca801500e83",
 									true,
 								},
-
+								
 								{
 									"9213641f-52e4-42e4-a25a-5c61b8dd239c",
 									true,
 								},
-
+								
 								{
 									"c1b656fc-7890-efb6-abe7-b33c21f8f743",
 									true,
@@ -12596,11 +12639,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Self",
 							conditionType = 13,
@@ -12610,9 +12653,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							buffID = 91,
 							category = "Self",
@@ -12621,9 +12664,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "local id=eventArgs.detectionTargetID\nlocal e=id and TensorCore.mGetEntity(id)\nreturn e~=nil and e.targetable==true",
@@ -12632,19 +12675,19 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"2f82222f-8a25-d8a5-89a4-fe30ad5d0549",
 									true,
 								},
-
+								
 								{
 									"b5272cb3-4840-bb65-837e-3428d7560f40",
 									true,
@@ -12657,9 +12700,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							channelCheckSpellID = 28051,
@@ -12670,9 +12713,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return data.frog_war_p7_reverse==true",
@@ -12693,30 +12736,30 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 7537,
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"e0f28f4a-6f67-e2c0-be91-77826175db43",
 									true,
 								},
-
+								
 								{
 									"c8ff1ec6-aafd-fc62-8f61-5d3a35a1d8d6",
 									true,
 								},
-
+								
 								{
 									"15c6b639-6b4b-b507-be2e-49341c1376e4",
 									true,
@@ -12727,29 +12770,29 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"e0f28f4a-6f67-e2c0-be91-77826175db43",
 									true,
 								},
-
+								
 								{
 									"c8ff1ec6-aafd-fc62-8f61-5d3a35a1d8d6",
 									true,
 								},
-
+								
 								{
 									"15c6b639-6b4b-b507-be2e-49341c1376e4",
 									true,
 								},
-
+								
 								{
 									"95d93548-6b78-89eb-a9e0-5877b0e4919f",
 									true,
@@ -12762,11 +12805,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Self",
 							conditionType = 13,
@@ -12776,9 +12819,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							buffID = 91,
 							category = "Self",
@@ -12787,9 +12830,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "local id=eventArgs.detectionTargetID\nlocal e=id and TensorCore.mGetEntity(id)\nreturn e~=nil and e.targetable==true",
@@ -12798,19 +12841,19 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"cc68d1c4-e410-3341-a31c-e633d9b0a6f4",
 									true,
 								},
-
+								
 								{
 									"fba8567a-5513-7cd2-9513-9dcc25ab9435",
 									true,
@@ -12823,9 +12866,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							channelCheckSpellID = 28051,
@@ -12836,9 +12879,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return data.frog_war_p7_reverse==true",
@@ -12860,11 +12903,11 @@ local tbl =
 			},
 		},
 	},
-	[262] =
+	[262] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -12873,52 +12916,52 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "Draw in/out",
 				uuid = "d2459bd8-e870-14d4-b67c-f58b784ef418",
 				version = 2,
 			},
 			inheritedObjectUUID = "2d8981d2-4f42-d2cb-81f3-9b089c94fcaa",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				enabled = false,
 			},
 		},
 	},
-	[264] =
+	[264] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"65686981-8a69-d492-8ec2-081b95c7f5b0",
 									false,
 								},
-
+								
 								{
 									"ad9bb268-a923-e3ad-bc42-67e77e6acca7",
 									true,
 								},
-
+								
 								{
 									"18c85f04-7995-190b-91b8-17e95a477bf7",
 									true,
 								},
-
+								
 								{
 									"55fb7baa-3f4c-f797-a20f-dbbfaf82f831",
 									true,
@@ -12931,11 +12974,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Self",
 							conditionType = 13,
@@ -12945,9 +12988,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							buffID = 91,
 							category = "Self",
@@ -12956,9 +12999,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "local id=eventArgs.detectionTargetID\nlocal e=id and TensorCore.mGetEntity(id)\nreturn e~=nil and e.targetable==true",
@@ -12967,14 +13010,14 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"b4ade142-d8cf-97aa-aeb8-6c846524cc91",
 									true,
@@ -12987,9 +13030,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return data.frog_war_p7_reverse==true",
@@ -13010,35 +13053,35 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"10a597e8-6a84-38ff-a8d2-9748471b3daf",
 									true,
 								},
-
+								
 								{
 									"3bdf3cda-aba7-8ba3-bd4b-45a542093d69",
 									true,
 								},
-
+								
 								{
 									"df843f9f-aa31-a087-94e6-36fcd4ea2036",
 									true,
 								},
-
+								
 								{
 									"50a4c7af-955e-d2a1-a753-2ab89fecbe3d",
 									false,
@@ -13051,11 +13094,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Self",
 							conditionType = 13,
@@ -13065,9 +13108,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							buffID = 91,
 							category = "Self",
@@ -13076,9 +13119,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "local id=eventArgs.detectionTargetID\nlocal e=id and TensorCore.mGetEntity(id)\nreturn e~=nil and e.targetable==true",
@@ -13087,14 +13130,14 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"37ad9a3a-aa61-6bc9-95d4-8b2bbf906b46",
 									true,
@@ -13107,9 +13150,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return data.frog_war_p7_reverse==true",
@@ -13131,17 +13174,17 @@ local tbl =
 			},
 		},
 	},
-	[265] =
+	[265] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_ShakeItOff",
@@ -13151,7 +13194,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1680.9,
@@ -13165,11 +13208,11 @@ local tbl =
 			},
 		},
 	},
-	[266] =
+	[266] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -13178,26 +13221,26 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "Draw in/out",
 				uuid = "e3339ac8-83e6-0da4-9de7-0f1d8fb6f4e7",
 				version = 2,
 			},
 			inheritedObjectUUID = "dd789161-7e78-9ceb-a24e-f5b167d50db7",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				enabled = false,
 			},
 		},
 	},
-	[267] =
+	[267] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -13207,11 +13250,11 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	[270] =
+	[270] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -13220,35 +13263,35 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"63d7ace0-6eeb-8c5a-ab34-e415ec679305",
 									false,
 								},
-
+								
 								{
 									"5d715af9-f2ea-9b91-ab89-a5cf38f0c55f",
 									true,
 								},
-
+								
 								{
 									"79c3cf2a-e4c0-45fa-95da-33510ec3b0f5",
 									true,
 								},
-
+								
 								{
 									"c422b614-af80-f73f-9d36-26a4e9894ab9",
 									false,
@@ -13260,29 +13303,29 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"63d7ace0-6eeb-8c5a-ab34-e415ec679305",
 									false,
 								},
-
+								
 								{
 									"5d715af9-f2ea-9b91-ab89-a5cf38f0c55f",
 									true,
 								},
-
+								
 								{
 									"79c3cf2a-e4c0-45fa-95da-33510ec3b0f5",
 									true,
 								},
-
+								
 								{
 									"c422b614-af80-f73f-9d36-26a4e9894ab9",
 									true,
@@ -13297,11 +13340,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Self",
 							conditionType = 13,
@@ -13311,9 +13354,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							buffID = 91,
 							category = "Self",
@@ -13322,9 +13365,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "local id=eventArgs.detectionTargetID\nlocal e=id and TensorCore.mGetEntity(id)\nreturn e~=nil and e.targetable==true",
@@ -13333,19 +13376,19 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"35b9d785-0c0d-69e6-afb0-ac4789a4fbcd",
 									true,
 								},
-
+								
 								{
 									"51b47df5-2dac-70c1-a6c0-c46f4caf69cd",
 									true,
@@ -13358,9 +13401,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							channelCheckSpellID = 28059,
@@ -13371,9 +13414,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return data.frog_war_p7_reverse==true",
@@ -13394,35 +13437,35 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"762d4583-979e-0681-a9be-4af4e0f0baf1",
 									true,
 								},
-
+								
 								{
 									"f5a66587-d0c9-5cf4-8d1e-e3d5e1b95730",
 									true,
 								},
-
+								
 								{
 									"94968a7f-17b7-7b8c-82ae-e0098f1638ac",
 									true,
 								},
-
+								
 								{
 									"28ecc324-1f7e-7a00-8e5b-9f99b4ed1f70",
 									true,
@@ -13435,11 +13478,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Self",
 							conditionType = 13,
@@ -13449,9 +13492,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							buffID = 91,
 							category = "Self",
@@ -13460,9 +13503,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "local id=eventArgs.detectionTargetID\nlocal e=id and TensorCore.mGetEntity(id)\nreturn e~=nil and e.targetable==true",
@@ -13471,19 +13514,19 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"f7cf3ded-e385-fe17-a9bb-c19b035f334d",
 									true,
 								},
-
+								
 								{
 									"d27c844b-e0db-0c31-aad0-2bb8d1030df3",
 									true,
@@ -13496,9 +13539,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							channelCheckSpellID = 28059,
@@ -13509,9 +13552,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return data.frog_war_p7_reverse==true",
@@ -13533,11 +13576,11 @@ local tbl =
 			},
 		},
 	},
-	[271] =
+	[271] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -13546,26 +13589,26 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "Draw in/out",
 				uuid = "45be7386-042d-e765-bfd8-43b93587f0ce",
 				version = 2,
 			},
 			inheritedObjectUUID = "b9b92c07-58ac-1541-a3f7-5015e98e839b",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				enabled = false,
 			},
 		},
 	},
-	[274] =
+	[274] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -13574,15 +13617,15 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 43,
 							atomicPriority = true,
@@ -13592,7 +13635,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1732.9,
@@ -13604,15 +13647,15 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
 							gVar = "ACR_RikuWAR3_Tankbar_Reprisal",
@@ -13622,7 +13665,7 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
 				},
 				mechanicTime = 1732.9,
@@ -13635,30 +13678,30 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"a9c71027-b226-2e7f-ba5e-20419014c74f",
 									false,
 								},
-
+								
 								{
 									"de60a029-90c7-1aa8-b1c0-e6f3485640a1",
 									true,
 								},
-
+								
 								{
 									"3c3702d3-c662-53b5-b317-8312b60e26fd",
 									true,
@@ -13672,29 +13715,29 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"a9c71027-b226-2e7f-ba5e-20419014c74f",
 									false,
 								},
-
+								
 								{
 									"de60a029-90c7-1aa8-b1c0-e6f3485640a1",
 									true,
 								},
-
+								
 								{
 									"3c3702d3-c662-53b5-b317-8312b60e26fd",
 									true,
 								},
-
+								
 								{
 									"855dde3f-9ac0-9152-9f93-adcf1c635e5f",
 									true,
@@ -13707,11 +13750,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Self",
 							conditionType = 13,
@@ -13721,9 +13764,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							buffID = 91,
 							category = "Self",
@@ -13732,9 +13775,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "local id=eventArgs.detectionTargetID\nlocal e=id and TensorCore.mGetEntity(id)\nreturn e~=nil and e.targetable==true",
@@ -13743,19 +13786,19 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"38791599-aa4c-0fd0-8adf-e8c799c657d6",
 									true,
 								},
-
+								
 								{
 									"d2ea7666-008f-ae50-b83a-94cde328fc77",
 									true,
@@ -13768,9 +13811,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							channelCheckSpellID = 28051,
@@ -13781,9 +13824,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return data.frog_war_p7_reverse==true",
@@ -13804,35 +13847,35 @@ local tbl =
 				version = 2,
 			},
 		},
-
+		
 		{
-			data =
+			data = 
 			{
-				actions =
+				actions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							aType = "ACR",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"3bdbfd9a-354a-d92c-a6d2-b5137600833b",
 									true,
 								},
-
+								
 								{
 									"cafa190e-63d1-bea4-93ec-4b5ea338693f",
 									true,
 								},
-
+								
 								{
 									"2cbaf918-da94-fe57-83b0-e52292f31652",
 									true,
 								},
-
+								
 								{
 									"8cb22ad4-e91b-dfd7-bb61-74c67354dad8",
 									false,
@@ -13844,29 +13887,29 @@ local tbl =
 							version = 2.1,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							actionID = 7533,
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"3bdbfd9a-354a-d92c-a6d2-b5137600833b",
 									true,
 								},
-
+								
 								{
 									"cafa190e-63d1-bea4-93ec-4b5ea338693f",
 									true,
 								},
-
+								
 								{
 									"2cbaf918-da94-fe57-83b0-e52292f31652",
 									true,
 								},
-
+								
 								{
 									"8cb22ad4-e91b-dfd7-bb61-74c67354dad8",
 									true,
@@ -13878,11 +13921,11 @@ local tbl =
 						},
 					},
 				},
-				conditions =
+				conditions = 
 				{
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Self",
 							conditionType = 13,
@@ -13892,9 +13935,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							buffID = 91,
 							category = "Self",
@@ -13903,9 +13946,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "local id=eventArgs.detectionTargetID\nlocal e=id and TensorCore.mGetEntity(id)\nreturn e~=nil and e.targetable==true",
@@ -13914,19 +13957,19 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Filter",
-							conditions =
+							conditions = 
 							{
-
+								
 								{
 									"b8658819-e5e3-6f7e-bfea-61e150d0f62a",
 									true,
 								},
-
+								
 								{
 									"dde576e7-c2d7-5047-8ce9-9ba6433c796e",
 									true,
@@ -13939,9 +13982,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Party",
 							channelCheckSpellID = 28051,
@@ -13952,9 +13995,9 @@ local tbl =
 							version = 3,
 						},
 					},
-
+					
 					{
-						data =
+						data = 
 						{
 							category = "Lua",
 							conditionLua = "return data.frog_war_p7_reverse==true",
@@ -13976,11 +14019,11 @@ local tbl =
 			},
 		},
 	},
-	[275] =
+	[275] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -13989,26 +14032,26 @@ local tbl =
 			inheritanceRoot = "store\\anyone\\dsw\\universal",
 			objectType = "folder",
 		},
-
+		
 		{
-			data =
+			data = 
 			{
 				name = "Draw in/out",
 				uuid = "755c87f4-702a-0136-b1cf-2bbcad61ae15",
 				version = 2,
 			},
 			inheritedObjectUUID = "57baee0b-e3a4-9c37-8961-f81f1349a1a9",
-			inheritedOverwrites =
+			inheritedOverwrites = 
 			{
 				enabled = false,
 			},
 		},
 	},
-	[280] =
+	[280] = 
 	{
-
+		
 		{
-			data =
+			data = 
 			{
 				displayPath = "",
 				name = "store\\anyone\\dsw\\universal",
@@ -14018,7 +14061,7 @@ local tbl =
 			objectType = "folder",
 		},
 	},
-	inheritedProfiles =
+	inheritedProfiles = 
 	{
 		"store\\anyone\\dsw\\universal",
 		"Frog\\Ultimates\\DSR\\Draws",
